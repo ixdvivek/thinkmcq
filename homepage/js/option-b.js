@@ -1,8 +1,7 @@
 /* ==========================================================================
    th!nkMCQ — Option B motion & "think" interactions (GSAP 3 + ScrollTrigger)
    - Headline words rise in, panel/doctor/bubble enter in sequence
-   - The thought bubble "types" the questions candidates ask, then picks an
-     answer from A–D (an MCQ nod), and moves on to the next question
+   - The thought bubble "types" the questions candidates ask, one after another
    - Hover or focus an exam chip and the doctor thinks about that exam
    - Gentle idle motion + pointer parallax for depth
    - Soft scroll reveals for the rest of the page
@@ -29,7 +28,7 @@
 
   const bubble = $("[data-thought]", hero);
   const textEl = $("[data-thought-text]", hero);
-  const opts = $$("[data-thought-opts] span", hero);
+  const tail = $("[data-thought-tail]", hero);
   const doctor = $("[data-doctor]", hero);
   const chips = $$(".exam-chip", hero);
   let questions = [];
@@ -52,13 +51,12 @@
   /* ---------- Entrance timeline ---------- */
   const words = $$(".wi", title);
   const reveals = $$("[data-reveal]", hero);
-  const dots = $$(".thought__dot", bubble);
   const panel = $(".hero-b__panel", hero);
 
   gsap.set(words, { y: 0, yPercent: 110 });
   gsap.set([reveals, chips], { autoAlpha: 0, y: 16 });
   gsap.set(bubble, { autoAlpha: 0, scale: 0.6, y: 20 });
-  gsap.set(dots, { autoAlpha: 0, scale: 0 });
+  gsap.set(tail, { scale: 0, transformOrigin: "50% 50%" });
   gsap.set(doctor, { autoAlpha: 0, y: 60 });
   if (panel && getComputedStyle(panel).display !== "none") gsap.set(panel, { xPercent: 100 });
   root.classList.remove("b-anim");
@@ -70,14 +68,14 @@
     .to(reveals, { autoAlpha: 1, y: 0, duration: 0.6, stagger: 0.1 }, 0.55)
     .to(chips, { autoAlpha: 1, y: 0, duration: 0.5, stagger: 0.06 }, 0.75)
     .to(doctor, { autoAlpha: 1, y: 0, duration: 1.1 }, 0.4)
-    .to(dots.slice().reverse(), { autoAlpha: 1, scale: 1, duration: 0.35, stagger: 0.12, ease: "back.out(3)" }, 1.1)
-    .to(bubble, { autoAlpha: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.6)" }, 1.35)
+    .to(bubble, { autoAlpha: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.6)" }, 1.2)
+    .to(tail, { scale: 1, duration: 0.4, ease: "back.out(3)" }, 1.6)
     .add(() => startThinking(), 1.9);
 
   /* ---------- Idle motion ---------- */
   gsap.to(doctor, { y: -6, duration: 3.2, ease: "sine.inOut", yoyo: true, repeat: -1, delay: 1.6 });
   gsap.to(bubble, { y: "-=8", duration: 2.6, ease: "sine.inOut", yoyo: true, repeat: -1, delay: 2.2 });
-  gsap.to(dots, { scale: 1.25, duration: 0.6, ease: "sine.inOut", stagger: { each: 0.2, repeat: -1, yoyo: true }, delay: 2 });
+  gsap.to(tail, { scale: 1.2, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: -1, delay: 2.2 });
   $$("[data-twinkle]").forEach((el, i) => {
     gsap.to(el, { rotate: 18, scale: 1.18, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1, delay: i * 0.5 });
   });
@@ -101,41 +99,24 @@
     return tl;
   };
 
-  const optionsIn = () => gsap.timeline()
-    .fromTo(opts, { autoAlpha: 0, y: 6, scale: 0.6 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.3, stagger: 0.07, ease: "back.out(2.5)" })
-    .call(() => {
-      // walk across A–D like a candidate weighing options, then settle on one
-      const pick = Math.floor(Math.random() * opts.length);
-      const walk = gsap.timeline();
-      opts.forEach((o, i) => walk.call(() => opts.forEach((x, k) => x.classList.toggle("is-picked", k === i)), null, i * 0.18));
-      walk.call(() => opts.forEach((x, k) => x.classList.toggle("is-picked", k === pick)), null, opts.length * 0.18 + 0.1);
-    });
-
-  const optionsOut = () => gsap.to(opts, { autoAlpha: 0, scale: 0.6, duration: 0.2, stagger: 0.03, onComplete: () => opts.forEach((o) => o.classList.remove("is-picked")) });
-
   function startThinking() {
     if (loop) loop.kill();
     loop = gsap.timeline({ repeat: -1 });
     questions.forEach((q, i) => {
-      loop.add(optionsOut())
-        .add(typeTo(q))
-        .add(optionsIn(), "+=0.2")
-        .to({}, { duration: 3.2 })
+      loop.add(typeTo(q))
+        .to({}, { duration: 3.6 })
         .call(() => { qIndex = (i + 1) % questions.length; });
     });
   }
 
   /* ---------- Chips: the doctor thinks about the exam you point at ---------- */
-  let resumeTimer;
+  let resumeTimer, typing;
   const thinkAbout = (chip) => {
     clearTimeout(resumeTimer);
     if (loop) loop.pause();
     chips.forEach((c) => c.classList.toggle("is-thinking", c === chip));
-    gsap.killTweensOf(opts);
-    gsap.timeline()
-      .add(optionsOut())
-      .add(typeTo(chip.dataset.think, 0.018))
-      .add(optionsIn(), "+=0.1");
+    if (typing) typing.kill();
+    typing = typeTo(chip.dataset.think, 0.018);
     gsap.fromTo(bubble, { scale: 0.96 }, { scale: 1, duration: 0.5, ease: "back.out(3)" });
   };
   const letGo = () => {
@@ -170,7 +151,7 @@
   /* Pause everything while the hero is off screen (saves battery) */
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => {
-      const tweens = gsap.getTweensOf([doctor, bubble, dots]);
+      const tweens = gsap.getTweensOf([doctor, bubble, tail]);
       tweens.forEach((t) => (entry.isIntersecting ? t.resume() : t.pause()));
       if (loop) entry.isIntersecting ? loop.resume() : loop.pause();
     }).observe(hero);

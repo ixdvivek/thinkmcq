@@ -256,23 +256,28 @@
       </div>
 
       <div class="hero-b__stage" data-stage>
-        <!-- Thought bubble: cycles through the questions candidates ask (aria-live off so it never interrupts) -->
-        <div class="thought" aria-hidden="true" data-thought>
-          <img class="thought__spark" src="assets/v2/sparkle-bubble.svg" alt="" width="32" height="32" data-twinkle>
-          <p class="thought__text" data-thought-text>Who can guide me on the accurate pattern of Gulf's Medical Council Exam?</p>
-          <div class="thought__opts" aria-hidden="true" data-thought-opts>
-            <span>A</span><span>B</span><span>C</span><span>D</span>
+        <!-- Thought bubble (shape, gradient and shadow from Figma "Frame 26"). Decorative, so hidden from screen readers -->
+        <div class="thought-wrap" aria-hidden="true">
+          <div class="thought" data-thought>
+            <svg class="thought__shape" viewBox="32 24 341 162" width="341" height="162" focusable="false">
+              <defs>
+                <radialGradient id="think-grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(373 156.5) rotate(-152.763) scale(247.997 247.997)">
+                  <stop stop-color="#8938D4"/><stop offset="1" stop-color="#1398F3"/>
+                </radialGradient>
+              </defs>
+              <path data-thought-tail d="M328 164C334.075 164 339 168.925 339 175C339 181.075 334.075 186 328 186C321.925 186 317 181.075 317 175C317 168.925 321.925 164 328 164Z" fill="url(#think-grad)"/>
+              <path d="M349 24C362.255 24 373 34.7452 373 48V118.3C373 139.121 356.121 156 335.3 156H324.298C316.761 156 309.871 160.258 306.5 167L305.267 169.466C302.652 174.696 297.306 178 291.459 178C288.234 178 285.09 176.99 282.469 175.112L266.238 163.484C259.445 158.617 251.298 156 242.942 156H72C49.9086 156 32 138.091 32 116V64C32 41.9086 49.9086 24 72 24H349Z" fill="url(#think-grad)"/>
+            </svg>
+            <img class="thought__spark" src="assets/v2/sparkle-bubble.svg" alt="" width="32" height="32" data-twinkle>
+            <p class="thought__text" data-thought-text>Who can guide me on the accurate pattern of Gulf's Medical Council Exam?</p>
           </div>
-          <span class="thought__dot thought__dot--1" aria-hidden="true"></span>
-          <span class="thought__dot thought__dot--2" aria-hidden="true"></span>
-          <span class="thought__dot thought__dot--3" aria-hidden="true"></span>
         </div>
         <!-- Questions the bubble cycles through (from the live site's hero slides) -->
         <script type="application/json" id="think-questions">["Who can guide me on the accurate pattern of Gulf's Medical Council Exam?","I got my dream job in Dubai. How do I clear the Medical Council Exam quickly?","Which MCQs match the latest Prometric pattern?"]</script>
 
         <picture class="hero-b__doctor" data-doctor>
           <source type="image/webp" srcset="assets/v2/doctor.webp">
-          <img src="assets/v2/doctor.png" alt="A doctor thinking about her Prometric exam" width="1002" height="643" fetchpriority="high">
+          <img src="assets/v2/doctor.png" alt="A doctor thinking about her Prometric exam" width="991" height="1254" fetchpriority="high">
         </picture>
       </div>
     </div>

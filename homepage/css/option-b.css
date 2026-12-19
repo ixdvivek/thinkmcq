@@ -117,27 +117,27 @@
   background: var(--sand-100);
   overflow: hidden;
 }
-.hero-b__doctor { position: absolute; left: 4%; bottom: -12px; width: min(118%, 720px); }
+.hero-b__doctor { position: absolute; bottom: 0; left: 50%; translate: -38% 0; width: min(62vw, 340px); }
 .hero-b__doctor img { width: 100%; height: auto; }
 
-.thought {
+/* Thought bubble — fixed 341×162 artboard from Figma; the wrapper scales it on small screens */
+.thought-wrap {
   position: absolute; z-index: 2;
-  top: var(--space-6); left: var(--gutter);
-  width: min(300px, 72%);
-  padding: 22px 24px 18px;
-  border-radius: 26px;
-  background: var(--grad-think);
-  color: var(--white);
-  box-shadow: 0 18px 40px rgba(60, 70, 200, 0.28);
-  transform-origin: 80% 110%;
+  top: var(--space-5); left: var(--gutter);
+  width: 341px; height: 162px;
+  transform-origin: 0 0;
+  scale: var(--bubble-scale, 1);
 }
-.thought__spark { position: absolute; top: -18px; left: 30px; width: 32px; height: 32px; }
+.thought { position: relative; width: 341px; height: 162px; transform-origin: 85% 100%; }
+.thought__shape { position: absolute; inset: 0; width: 341px; height: 162px; overflow: visible; filter: drop-shadow(16px 24px 24px rgba(0, 0, 0, 0.2)); }
+.thought__spark { position: absolute; left: 43px; top: -19px; width: 32px; height: 32px; }
 .thought__text {
-  min-height: 3lh;
-  font-size: clamp(1.0625rem, 0.95rem + 0.4vw, 1.3125rem);
-  line-height: 1.15;
-  letter-spacing: 0.01em;
-  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.18);
+  position: absolute; left: 33px; top: 29px; width: 290px;
+  font-family: var(--font-body);
+  font-size: 21px; line-height: 24px; letter-spacing: 0.3px;
+  color: var(--white);
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25);
+  text-wrap: pretty;
 }
 .thought__text.is-typing::after {
   content: ""; display: inline-block; width: 2px; height: 0.95em; margin-left: 2px;
@@ -145,40 +145,28 @@
   animation: caret 0.8s steps(1) infinite;
 }
 @keyframes caret { 50% { opacity: 0; } }
-.thought__opts { display: flex; gap: 6px; margin-top: var(--space-3); }
-.thought__opts span {
-  display: grid; place-items: center;
-  width: 26px; height: 26px; border-radius: 50%;
-  background: rgba(255, 255, 255, 0.18);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
-  font-size: 0.6875rem; font-weight: var(--fw-bold);
-  transition: background-color var(--dur-base), color var(--dur-base), transform var(--dur-base) var(--ease-out);
-}
-.thought__opts span.is-picked { background: var(--white); color: #4f6df0; transform: scale(1.12); }
-.thought__dot { position: absolute; border-radius: 50%; background: #6a56e3; }
-.thought__dot--1 { width: 20px; height: 20px; right: 54px; bottom: -26px; }
-.thought__dot--2 { width: 13px; height: 13px; right: 34px; bottom: -48px; background: #7a4fe0; }
-.thought__dot--3 { width: 8px; height: 8px; right: 22px; bottom: -64px; background: #8a3fd6; }
+@media (max-width: 479.98px) { .thought-wrap { --bubble-scale: 0.86; } }
 
-/* Desktop: true split layout like the Figma frame */
+/* Desktop: true split layout like the Figma frame (1640 artboard → vw values) */
 @media (min-width: 1024px) {
   .hero-b { min-height: clamp(680px, calc(100svh - 98px), 926px); display: flex; }
   .hero-b__panel { display: block; position: absolute; inset: 0 0 0 50%; z-index: -1; background: var(--sand-100); }
   .hero-b__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; flex: 1; }
   .hero-b__copy { align-content: center; padding-block: var(--space-10) var(--space-14); padding-right: var(--space-10); }
   .hero-b__stage { position: static; min-height: 0; margin: 0; background: none; overflow: visible; }
-  .hero-b__doctor { left: calc(50% + 2vw); bottom: -12px; width: min(54vw, 900px); }
-  .thought { top: calc(var(--header-h) + clamp(16px, 4vh, 60px)); left: calc(50% - clamp(40px, 6vw, 100px)); width: 340px; padding: 28px 32px 22px; }
+  /* Figma: 607 wide, left edge 179px into the panel, sitting on the search band */
+  .hero-b__doctor { left: calc(50% + 10.9vw); translate: none; width: clamp(420px, 37vw, 640px); }
+  /* Figma: bubble at x 725 / y 185 on a 1640 frame → 95px left of the panel */
+  .thought-wrap { top: calc(var(--header-h) + clamp(24px, 3.6vw, 57px)); left: calc(50% - 5.8vw); }
 }
-@media (min-width: 1024px) and (max-height: 760px) { .hero-b__doctor { width: min(46vw, 760px); } }
+@media (min-width: 1024px) and (max-height: 820px) { .hero-b__doctor { width: clamp(380px, 31vw, 560px); } }
 @media (max-width: 1023.98px) {
-  .hero-b__stage { min-height: clamp(380px, 70vw, 560px); }
-  .hero-b__doctor { left: 30%; width: min(96%, 640px); }
+  .hero-b__stage { min-height: calc(50vw * 1.27 + 24px); }
+  .hero-b__doctor { left: 58%; width: 50vw; }
 }
 @media (max-width: 479.98px) {
-  .hero-b__stage { min-height: 360px; }
-  .hero-b__doctor { left: 16%; width: 118%; }
-  .thought { width: 78%; padding: 18px 20px 14px; }
+  .hero-b__stage { min-height: 460px; }
+  .hero-b__doctor { left: 66%; width: 66%; }
 }
 
 /* Hide hero pieces before GSAP takes over (class set inline in <head>; removed by option-b.js, with a fallback) */
