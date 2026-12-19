@@ -384,6 +384,38 @@
 .pkg-card__amount { font-weight: var(--fw-extrabold); font-size: 1.375rem; line-height: 1.15; color: var(--color-brand); }
 .pkg-card__amount sup { font-size: 0.6em; font-weight: var(--fw-bold); top: -0.5em; }
 .pkg-card__per { font-family: var(--font-body); font-size: var(--fs-2xs); color: var(--color-text-muted); }
+/* Compare-at price: sits right after the current price, smaller and muted, so the price you pay is read first */
+.pkg-card__was {
+  font-family: var(--font-display); font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm); color: var(--ink-500);
+  text-decoration-thickness: 1.5px;
+}
+
+/* ---------- Phones: list layout (thumbnail left, details right) ---------- */
+@media (max-width: 639.98px) {
+  .pkg-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+  .pkg-card {
+    flex-direction: row; align-items: center; gap: 14px;
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
+  }
+  .pkg-card:hover { border-color: var(--grey-350); }
+  .pkg-card:has(a:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  .pkg-card:has(a:focus-visible) .pkg-card__media { outline: none; }
+  .pkg-card__media { flex: none; width: 88px; border-radius: var(--radius-md); }
+  .pkg-card:hover .pkg-card__media { transform: none; box-shadow: none; }
+  .pkg-card__media.ph svg { width: 28px; height: 28px; }
+  .pkg-card__body { flex: 1; min-width: 0; gap: 2px; }
+  .pkg-card__title {
+    font-size: 1.0625rem; line-height: 1.3;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .pkg-card__from { margin-top: var(--space-1); }
+  .pkg-card__amount { font-size: 1.25rem; }
+}
 
 .pkg-more { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); margin-top: var(--stack-gap); }
 .pkg-grid [data-extra][hidden] { display: none; }
