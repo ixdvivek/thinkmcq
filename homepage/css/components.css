@@ -263,7 +263,7 @@
 .field-pill input::placeholder { color: var(--ink-900); opacity: 1; }
 .field-pill__btn { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; margin-right: -6px; border-radius: 50%; }
 .field-pill__btn:hover { background: var(--grey-150); }
-.searchbar__query { flex: 1; min-width: 0; }
+.searchbar__query { flex: 1 1 auto; min-width: 0; }
 
 .select { position: relative; }
 .select__btn { width: 100%; justify-content: space-between; text-align: left; }
@@ -342,7 +342,7 @@
 }
 .tabs__tab:hover { background: rgba(255, 255, 255, 0.75); }
 .tabs__tab[aria-selected="true"] { background: var(--ink-900); color: var(--white); }
-.tabs__tab[aria-selected="true"] .tabs__panel { margin-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+.tabs__panel { margin-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
 .tabs__panel[hidden] { display: none; }
 .tabs__panel:focus-visible { outline-offset: 8px; }
 
