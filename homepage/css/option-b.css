@@ -143,7 +143,6 @@
   text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25);
   text-wrap: pretty;
 }
-@media (max-width: 479.98px) { .thought-wrap { --bubble-scale: 0.86; } }
 
 /* Desktop: true split layout like the Figma frame (1640 artboard → vw values) */
 @media (min-width: 1024px) {
@@ -161,15 +160,60 @@
   .thought-wrap { top: calc(var(--header-h) + clamp(24px, 3.6vw, 57px)); left: calc(50% + var(--bubble-x, -6.34vw)); }
 }
 @media (min-width: 1024px) and (max-height: 820px) { .hero-b__person--doctor { width: clamp(380px, 31vw, 560px); } .hero-b__person--guy { width: clamp(360px, 29.5vw, 530px); } }
+/* ---------- Phones & tablets (Figma "iPhone 18 Pro Max - 1"): one sand canvas, copy on top,
+   bubble + person underneath, search band closing the first screen ---------- */
 @media (max-width: 1023.98px) {
-  .hero-b__stage { min-height: calc(50vw * 1.27 + 24px); }
-  .hero-b__person { left: 58%; width: 50vw; }
-  .hero-b__person--guy { width: 48vw; }
+  .theme-b { --band-h: 144px; }
+  .site-header--b.site-header--overlay { background: var(--white); }
+  .hero-b {
+    display: flex; flex-direction: column;
+    min-height: calc(100svh - var(--band-h));
+    background: var(--sand-100);
+    overflow: visible;   /* the search band overlaps the person, as in Figma */
+  }
+  .hero-b__grid { flex: 1; display: flex; flex-direction: column; gap: 0; }
+  .hero-b__copy { padding-block: var(--space-8) var(--space-6); gap: var(--space-4); }
+  .hero-b__title { font-size: clamp(2.25rem, 1.5rem + 3.4vw, 3.25rem); max-width: 8.3em; }
+  .hero-b__sub { font-size: var(--fs-xs); }
+  .hero-b .btn-row { flex-wrap: nowrap; width: 100%; max-width: 420px; }
+  .hero-b .btn-row .btn { min-width: 0; }
+  .hero-b .btn--ai { flex: 1; }
+  .exam-chips { display: none; }
+
+  /* Stage takes whatever height is left; the person is sized from that height, not the width */
+  .hero-b__stage {
+    flex: 1;
+    min-height: clamp(250px, 36svh, 520px);
+    margin: 0; background: none; overflow: visible;
+  }
+  .thought-wrap { top: 0; left: 25%; --bubble-scale: 0.72; }
+  .hero-b__person {
+    left: 25%; translate: none;
+    top: calc(162px * 0.72 + 8px); bottom: -72px;
+    width: auto; height: auto;
+  }
+  .hero-b__person img { height: 100%; width: auto; max-width: none; }
+  .hero-b__person--guy { width: auto; }
 }
-@media (max-width: 479.98px) {
-  .hero-b__stage { min-height: 460px; }
-  .hero-b__person { left: 66%; width: 66%; }
-  .hero-b__person--guy { left: 60%; width: 63%; }
+@media (max-width: 1023.98px) and (max-height: 740px) { .hero-b__stage { min-height: 300px; } }
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .thought-wrap { --bubble-scale: 0.85; left: 30%; }
+  .hero-b__person { left: 30%; }
+  .hero-b__person { top: calc(162px * 0.85 + 8px); }
+}
+/* Short-label swap for the AI button on small screens */
+.lbl-short { display: none; }
+@media (max-width: 1023.98px) { .lbl-long { display: none; } .lbl-short { display: inline; } }
+
+/* Header login next to the menu button (phones & tablets) */
+.header-login { display: inline-flex; }
+@media (min-width: 1200px) { .header-login { display: none; } }
+
+/* iOS zooms into inputs under 16px — keep the compact sticky bar at 16px on touch screens */
+@media (max-width: 1023.98px) {
+  .hero-search--band { padding-block: var(--space-4); top: calc(var(--space-3) - var(--space-4)); }
+  .hero-search--band .searchbar { gap: var(--space-3); }
+  .hero-search.is-stuck .field-pill input { font-size: 16px; }
 }
 
 /* Hide hero pieces before GSAP takes over (class set inline in <head>; removed by option-b.js, with a fallback) */
@@ -182,7 +226,6 @@
 .hero-search--band .searchbar { background: transparent; box-shadow: none; padding: 0; border-radius: 0; }
 .hero-search--band.is-stuck { background: transparent; pointer-events: none; }
 .hero-search--band.is-stuck .searchbar { pointer-events: auto; background: var(--grad-band); }
-@media (max-width: 767.98px) { .hero-search--band { padding-block: var(--space-4); top: calc(var(--space-3) - var(--space-4)); } }
 
 /* ---------- Logo wall ---------- */
 .councils-b { padding-block: var(--space-14) var(--section-y); text-align: center; }
