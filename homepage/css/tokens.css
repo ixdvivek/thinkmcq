@@ -1,0 +1,150 @@
+/* ==========================================================================
+   th!nkMCQ — Design tokens
+   One source of truth for colour, type, spacing, radius, shadow and layout.
+   Consolidated from the Figma file (SDS / iOS / Material values were mixed);
+   every value used in the CSS comes from here.
+   ========================================================================== */
+
+:root {
+  /* ---------- Colour: primitives ---------- */
+  --red-50:  #fbf1ed;   /* tinted card surface */
+  --red-100: #f6dcd6;
+  --red-500: #cc3627;   /* brand red */
+  --red-600: #b02d20;   /* hover / pressed */
+  --red-700: #8f2419;
+
+  --ink-900: #272626;   /* primary text, dark buttons */
+  --ink-700: #55524f;
+  --ink-600: #5f5c5a;   /* secondary text */
+  --ink-500: #858180;
+  --ink-a62: rgba(39, 38, 38, 0.62); /* muted body text on light */
+
+  --grey-50:  #fafafa;  /* alt section background */
+  --grey-100: #f5f5f3;  /* image placeholders */
+  --grey-150: #f0f0ee;  /* nav pill */
+  --grey-200: #ebebeb;  /* hairlines */
+  --grey-250: #e6e6e6;  /* card borders */
+  --grey-300: #d9d9d9;  /* placeholder fill */
+  --grey-350: #d2d2d2;  /* input borders */
+
+  --cyan-400: #32c5f4;  /* feature icon circles */
+
+  --black:      #000000;
+  --dark-800:   #232323; /* cards on dark */
+  --on-dark:    #eff1f0;
+  --on-dark-a58: rgba(239, 241, 240, 0.58);
+  --white:      #ffffff;
+
+  /* ---------- Colour: semantic (use these in components) ---------- */
+  --color-brand:            var(--red-500);
+  --color-brand-hover:      var(--red-600);
+  --color-brand-tint:       var(--red-50);
+
+  --color-text:             var(--ink-900);
+  --color-text-muted:       var(--ink-a62);
+  --color-text-subtle:      var(--ink-600);
+  --color-text-inverse:     var(--white);
+
+  --color-bg:               var(--white);
+  --color-bg-alt:           var(--grey-50);
+  --color-bg-placeholder:   var(--grey-100);
+  --color-bg-nav:           var(--grey-150);
+  --color-bg-dark:          var(--black);
+  --color-surface-dark:     var(--dark-800);
+
+  --color-border:           var(--grey-250);
+  --color-border-subtle:    var(--grey-200);
+  --color-border-input:     var(--grey-350);
+
+  --color-accent:           var(--cyan-400);
+  --color-focus:            #1a73e8;
+
+  /* ---------- Typography ---------- */
+  --font-display: "42dot Sans", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body:    "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fw-regular:   400;
+  --fw-medium:    500;
+  --fw-semibold:  600;
+  --fw-bold:      700;
+  --fw-extrabold: 800;
+
+  /* Fluid scale: min @ 375px → max @ 1440px */
+  --fs-display: clamp(2rem, 1.47rem + 2.25vw, 3rem);         /* 32 → 48 */
+  --fs-h2:      clamp(1.75rem, 1.47rem + 1.2vw, 2.5rem);     /* 28 → 40 */
+  --fs-h3:      clamp(1.375rem, 1.27rem + 0.45vw, 1.625rem); /* 22 → 26 */
+  --fs-lead:    clamp(1.125rem, 1.03rem + 0.38vw, 1.5rem);   /* 18 → 24 */
+  --fs-title:   clamp(1.25rem, 1.2rem + 0.23vw, 1.375rem);   /* 20 → 22 */
+  --fs-lg:      1.25rem;   /* 20 */
+  --fs-md:      1rem;      /* 16 body */
+  --fs-sm:      0.9375rem; /* 15 */
+  --fs-xs:      0.875rem;  /* 14 nav, meta */
+  --fs-2xs:     0.8125rem; /* 13 footnote */
+  --fs-overline: 0.6875rem;/* 11 */
+
+  --lh-tight:   1.12;  /* display + h2 (44.8 / 40) */
+  --lh-snug:    1.33;  /* titles (32 / 24) */
+  --lh-normal:  1.5;   /* body (24 / 16) */
+
+  --ls-display: -0.025em; /* -1px @ 40px */
+  --ls-title:   -0.002em;
+  --ls-body:    -0.001em;
+  --ls-overline: 0.1em;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-1:  0.25rem;  /*  4 */
+  --space-2:  0.5rem;   /*  8 */
+  --space-3:  0.75rem;  /* 12 */
+  --space-4:  1rem;     /* 16 */
+  --space-5:  1.25rem;  /* 20 */
+  --space-6:  1.5rem;   /* 24 */
+  --space-8:  2rem;     /* 32 */
+  --space-10: 2.5rem;   /* 40 */
+  --space-12: 3rem;     /* 48 */
+  --space-14: 3.5rem;   /* 56 */
+  --space-18: 4.5rem;   /* 72 */
+  --space-20: 5rem;     /* 80 */
+
+  --section-y: clamp(3.5rem, 2.6rem + 3.8vw, 5rem);  /* 56 → 80 */
+  --stack-gap: clamp(1.5rem, 1.1rem + 1.6vw, 2.5rem);  /* 24 → 40 */
+
+  /* ---------- Radius ---------- */
+  --radius-xs:   4px;
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   22px;
+  --radius-pill: 999px;
+
+  /* ---------- Shadow & effects ---------- */
+  --shadow-hairline: 0 0 0 0.5px rgba(29, 26, 24, 0.08);
+  --shadow-sm: 0 1px 2px rgba(17, 17, 17, 0.06);
+  --shadow-md: 0 8px 24px rgba(17, 17, 17, 0.08);
+  --shadow-lg: 0 20px 48px rgba(17, 17, 17, 0.14);
+  --blur-nav:  blur(50px);
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 600ms;
+
+  /* ---------- Layout ---------- */
+  --container-max: 1296px;   /* content width in Figma (172px gutters @1640) */
+  --container-wide: 1400px;  /* feature block */
+  --gutter: clamp(1.25rem, 0.5rem + 3.2vw, 2.5rem);  /* 20 → 40 */
+  --header-h: 92px;
+
+  /* ---------- Z-index ---------- */
+  --z-header: 100;
+  --z-dropdown: 200;
+  --z-drawer: 300;
+}
+
+/* Breakpoints (for reference — CSS custom properties can't be used in media queries)
+   sm  ≥ 576px   large phones / small tablets
+   md  ≥ 768px   tablets
+   lg  ≥ 1024px  small laptops / tablet landscape
+   xl  ≥ 1280px  desktops
+   2xl ≥ 1536px  large desktops (design frame is 1640)
+*/

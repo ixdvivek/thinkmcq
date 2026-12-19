@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- DEV: keep the existing CSRF meta tag here, e.g. <meta name="csrf-token" content="{{ csrf_token() }}"> -->
+  <title>Gulf Medical Council Exam Preparation | Prometric Study Material | th!nkMCQ®</title>
+  <meta name="claude:search" content="Responsive homepage redesign for th!nkMCQ, an AI-enabled Prometric exam preparation site for Gulf medical council licensing exams. Visitors browse MCQ packages by profession using tabs, pick their council from a dropdown, and read about AI scenario practice. Red, white and charcoal design with a dark photo hero, package cards and a dark testimonials band.">
+  <meta name="description" content="th!nkMCQ® — AI-enabled Prometric exam preparation for DHA, DHCC, HAAD/DOH, MOH, NHRA, OMSB, QCHP, SCFHS/SLE and MOH Kuwait. MCQ packages for doctors, dentists, nurses and allied health professionals.">
+  <link rel="canonical" href="https://thinkmcqtest.phitanydev.in/">
+  <meta name="theme-color" content="#cc3627">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="th!nkMCQ®">
+  <meta property="og:title" content="Gulf Medical Council Exam Preparation | th!nkMCQ®">
+  <meta property="og:description" content="World's 1st and largest AI-powered exam simulator for all Gulf Medical Council exams.">
+  <meta property="og:image" content="assets/img/hero-1280.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- DEV: keep Google Tag Manager (GTM-KKBDKZP) and the facebook-domain-verification meta from the live site -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=42dot+Sans:wght@400;500;600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-1280.webp" imagesrcset="assets/img/hero-768.webp 768w, assets/img/hero-1280.webp 1280w, assets/img/hero-2000.webp 2000w" imagesizes="100vw" fetchpriority="high">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "th!nkMCQ",
+    "url": "https://thinkmcqtest.phitanydev.in/",
+    "email": "info@thinkmcq.com",
+    "parentOrganization": { "@type": "Organization", "name": "Souvenir International", "url": "https://www.souvenirintl.com" },
+    "sameAs": [
+      "https://www.facebook.com/thinkmcq",
+      "https://www.instagram.com/thinkmcq/",
+      "https://www.linkedin.com/company/thinkmcq/",
+      "https://www.youtube.com/channel/UCHJeHx60pII5mSPofLtSdPg",
+      "https://twitter.com/ThinkMcq"
+    ]
+  }
+  </script>
+</head>
+<body>
+<!-- Icons: Lucide (lucide.dev, ISC licence) — swap for lucide font/package if preferred -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1" /> <circle cx="19" cy="21" r="1" /> <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" /></g></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></g></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></g></symbol>
+<symbol id="i-chevron-sm" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></g></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /> <path d="m21.854 2.147-10.94 10.939" /></g></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></g></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></g></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /> <circle cx="9" cy="9" r="2" /> <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></g></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" /></g></symbol>
+<symbol id="i-shuffle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m18 14 4 4-4 4" /> <path d="m18 2 4 4-4 4" /> <path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22" /> <path d="M2 6h1.972a4 4 0 0 1 3.6 2.2" /> <path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45" /></g></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <circle cx="12" cy="12" r="3" /> <path d="m16 16-1.9-1.9" /></g></symbol>
+<symbol id="i-brain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" /> <path d="M9 13a4.5 4.5 0 0 0 3-4" /> <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" /> <path d="M3.477 10.896a4 4 0 0 1 .585-.396" /> <path d="M6 18a4 4 0 0 1-1.967-.516" /> <path d="M12 13h4" /> <path d="M12 18h6a2 2 0 0 1 2 2v1" /> <path d="M12 8h8" /> <path d="M16 8V5a2 2 0 0 1 2-2" /> <circle cx="16" cy="13" r=".5" /> <circle cx="18" cy="3" r=".5" /> <circle cx="20" cy="21" r=".5" /> <circle cx="20" cy="8" r=".5" /></g></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2" /> <line x1="12" x2="15" y1="14" y2="11" /> <circle cx="12" cy="14" r="8" /></g></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></g></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></g></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /> <rect width="4" height="12" x="2" y="9" /> <circle cx="4" cy="4" r="2" /></g></symbol>
+<symbol id="i-youtube" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /> <path d="m10 15 5-3-5-3z" /></g></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" /></g></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></g></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================================================================
+     HEADER  (shared partial — reuse on every page)
+     ====================================================================== -->
+<header class="site-header site-header--overlay" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="th!nkMCQ home">
+      <img class="brand__light" src="assets/logos/thinkmcq-header-light.svg" alt="th!nkMCQ" width="177" height="44">
+      <img class="brand__dark" src="assets/logos/thinkmcq-header-dark.svg" alt="" aria-hidden="true" width="177" height="44">
+    </a>
+
+    <nav class="nav-main" aria-label="Main">
+      <ul class="nav-main__list list-reset" role="list">
+        <li><a class="nav-main__link" href="/" aria-current="page">Home</a></li>
+        <li class="nav-item">
+          <button class="nav-main__link" type="button" aria-expanded="false" aria-controls="mega-packages" data-dropdown-toggle>
+            MCQs Packages <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-sm"/></svg>
+          </button>
+          <div class="mega" id="mega-packages" data-dropdown>
+            <div class="mega__head">
+              <p>Choose your medical council, then your profession</p>
+              <a class="link-arrow" href="#serviceslist">All packages <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <!-- DYNAMIC: loop councils → professions -->
+            <ul class="mega__grid list-reset" role="list">
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/dha">DHA <small>Dubai, UAE</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/dha/doctors">Doctors</a></li><li><a href="/search/dha/dentist">Dentist</a></li><li><a href="/search/dha/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/dha/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/dhcc">DHCC <small>Dubai Healthcare City</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/dhcc/doctors">Doctors</a></li><li><a href="/search/dhcc/dentist">Dentist</a></li><li><a href="/search/dhcc/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/dhcc/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/haad">HAAD <small>Abu Dhabi, UAE</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/haad/doctors">Doctors</a></li><li><a href="/search/haad/dentist">Dentist</a></li><li><a href="/search/haad/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/haad/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/moh-uae">MOH - UAE <small>Northern Emirates</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/moh-uae/doctors">Doctors</a></li><li><a href="/search/moh-uae/dentist">Dentist</a></li><li><a href="/search/moh-uae/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/moh-uae/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/nhra">NHRA <small>Bahrain</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/nhra/doctors">Doctors</a></li><li><a href="/search/nhra/dentist">Dentist</a></li><li><a href="/search/nhra/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/nhra/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/omsb">OMSB <small>Oman</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/omsb/doctors">Doctors</a></li><li><a href="/search/omsb/dentist">Dentist</a></li><li><a href="/search/omsb/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/omsb/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/qchp">QCHP <small>Qatar</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/qchp/doctors">Doctors</a></li><li><a href="/search/qchp/dentist">Dentist</a></li><li><a href="/search/qchp/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/qchp/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/scfhs-sle">SCFHS/SLE <small>Saudi Arabia</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/scfhs-sle/doctors">Doctors</a></li><li><a href="/search/scfhs-sle/dentist">Dentist</a></li><li><a href="/search/scfhs-sle/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/scfhs-sle/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+              <li class="mega__council">
+                <a class="mega__council-link" href="/license/moh-kuwait">MOH - Kuwait <small>Kuwait</small></a>
+                <ul class="mega__profs list-reset" role="list"><li><a href="/search/moh-kuwait/doctors">Doctors</a></li><li><a href="/search/moh-kuwait/dentist">Dentist</a></li><li><a href="/search/moh-kuwait/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/moh-kuwait/alternative-medicine">Alternative Medicine</a></li></ul>
+              </li>
+            </ul>
+          </div>
+        </li>
+        <li><a class="nav-main__link" href="#aboutus">About Us</a></li>
+        <li><a class="nav-main__link" href="#service">Services</a></li>
+        <li><a class="nav-main__link" href="#whychoose">Why Choose Us</a></li>
+        <li><a class="nav-main__link" href="/faq">FAQ</a></li>
+        <li><a class="nav-main__link" href="/blog">Blog</a></li>
+      </ul>
+      <span class="nav-main__divider" aria-hidden="true"></span>
+      <a class="cart-link" href="/cart" aria-label="Cart, 0 items">
+        <svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg>
+        <span class="cart-link__count" data-count="0">0</span> <!-- DYNAMIC: cart count -->
+      </a>
+      <a class="btn btn--dark btn--sm" href="/user">Login</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="cart-link" href="/cart" aria-label="Cart, 0 items">
+        <svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg>
+        <span class="cart-link__count" data-count="0">0</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu" data-menu-toggle>
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+</header>
+
+  <!-- Mobile / tablet drawer -->
+<div class="drawer" id="drawer" data-drawer>
+  <nav class="drawer__nav" aria-label="Mobile">
+    <a class="drawer__link" href="/">Home</a>
+    <button class="drawer__acc-btn" type="button" aria-expanded="false" aria-controls="drawer-packages" data-accordion>
+      MCQs Packages <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+    </button>
+    <div class="drawer__acc-panel" id="drawer-packages" hidden>
+        <details class="drawer__council">
+          <summary>DHA <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/dha">All DHA packages</a></li><li><a href="/search/dha/doctors">Doctors</a></li><li><a href="/search/dha/dentist">Dentist</a></li><li><a href="/search/dha/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/dha/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+        <details class="drawer__council">
+          <summary>DHCC <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/dhcc">All DHCC packages</a></li><li><a href="/search/dhcc/doctors">Doctors</a></li><li><a href="/search/dhcc/dentist">Dentist</a></li><li><a href="/search/dhcc/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/dhcc/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+        <details class="drawer__council">
+          <summary>HAAD <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/haad">All HAAD packages</a></li><li><a href="/search/haad/doctors">Doctors</a></li><li><a href="/search/haad/dentist">Dentist</a></li><li><a href="/search/haad/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/haad/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+        <details class="drawer__council">
+          <summary>MOH - UAE <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/moh-uae">All MOH - UAE packages</a></li><li><a href="/search/moh-uae/doctors">Doctors</a></li><li><a href="/search/moh-uae/dentist">Dentist</a></li><li><a href="/search/moh-uae/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/moh-uae/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+        <details class="drawer__council">
+          <summary>NHRA <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/nhra">All NHRA packages</a></li><li><a href="/search/nhra/doctors">Doctors</a></li><li><a href="/search/nhra/dentist">Dentist</a></li><li><a href="/search/nhra/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/nhra/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+        <details class="drawer__council">
+          <summary>OMSB <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/omsb">All OMSB packages</a></li><li><a href="/search/omsb/doctors">Doctors</a></li><li><a href="/search/omsb/dentist">Dentist</a></li><li><a href="/search/omsb/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/omsb/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+        <details class="drawer__council">
+          <summary>QCHP <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/qchp">All QCHP packages</a></li><li><a href="/search/qchp/doctors">Doctors</a></li><li><a href="/search/qchp/dentist">Dentist</a></li><li><a href="/search/qchp/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/qchp/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+        <details class="drawer__council">
+          <summary>SCFHS/SLE <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/scfhs-sle">All SCFHS/SLE packages</a></li><li><a href="/search/scfhs-sle/doctors">Doctors</a></li><li><a href="/search/scfhs-sle/dentist">Dentist</a></li><li><a href="/search/scfhs-sle/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/scfhs-sle/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+        <details class="drawer__council">
+          <summary>MOH - Kuwait <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="list-reset" role="list"><li><a href="/license/moh-kuwait">All MOH - Kuwait packages</a></li><li><a href="/search/moh-kuwait/doctors">Doctors</a></li><li><a href="/search/moh-kuwait/dentist">Dentist</a></li><li><a href="/search/moh-kuwait/nurses-allied-health">Nurses &amp; Allied Health</a></li><li><a href="/search/moh-kuwait/alternative-medicine">Alternative Medicine</a></li></ul>
+        </details>
+    </div>
+    <a class="drawer__link" href="#aboutus" data-drawer-close>About Us</a>
+    <a class="drawer__link" href="#service" data-drawer-close>Services</a>
+    <a class="drawer__link" href="#whychoose" data-drawer-close>Why Choose Us</a>
+    <a class="drawer__link" href="/faq">FAQ</a>
+    <a class="drawer__link" href="/blog">Blog</a>
+  </nav>
+  <div class="drawer__footer">
+    <a class="btn btn--dark" href="/user">Login</a>
+    <a class="btn btn--ghost" href="mailto:info@thinkmcq.com">info@thinkmcq.com</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ====================================================================
+       HERO
+       ==================================================================== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <picture class="hero__bg">
+      <source type="image/webp" srcset="assets/img/hero-768.webp 768w, assets/img/hero-1280.webp 1280w, assets/img/hero-2000.webp 2000w" sizes="100vw">
+      <img src="assets/img/hero-1280.jpg" srcset="assets/img/hero-768.jpg 768w, assets/img/hero-1280.jpg 1280w, assets/img/hero-2000.jpg 2000w" sizes="100vw" alt="" width="2000" height="1055" fetchpriority="high">
+    </picture>
+    <div class="container hero__inner">
+      <!-- DYNAMIC: hero slides (live site rotates these headlines) -->
+      <div class="hero__rotator" data-rotator>
+        <h1 class="t-display hero__title" id="hero-title">Who can Guide me on the accurate pattern of Gulf's Medical Council Exam?</h1>
+        <p class="t-display hero__title" aria-hidden="true">I got my dream job in Dubai, but need to clear the Medical Council Exam at the earliest. How to do it quickly?</p>
+      </div>
+      <p class="hero__sub">Designed for DHA, MOH, DOH, and other Gulf Countries’ Medical Council Licensing Exams.</p>
+      <div class="btn-row">
+        <a class="btn" href="#serviceslist">Start Practicing</a>
+        <a class="btn btn--light" href="#ai-prep">See how AI rebuilds questions</a>
+      </div>
+      <div class="hero__dots" aria-hidden="true" data-rotator-dots></div>
+    </div>
+  </section>
+
+  <!-- Search (overlaps the hero) -->
+  <div class="hero-search" data-sticky-search>
+    <div class="container">
+      <!-- DEV: point action at the real search route; council + q are sent as GET params -->
+      <form class="searchbar" action="/search" method="get" role="search" aria-label="Find an MCQ package">
+        <div class="select" data-select>
+          <input type="hidden" name="council" value="" data-select-value>
+          <button class="field-pill select__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="council-list" data-select-btn>
+            <span data-select-label>MCQs Packages</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </button>
+          <ul class="select__list list-reset" id="council-list" role="listbox" aria-label="Medical council" tabindex="-1" hidden>
+            <li class="select__option" role="option" data-value="" aria-selected="true">All councils</li>
+            <li class="select__option" role="option" data-value="dha" aria-selected="false">DHA <small>Dubai, UAE</small></li>
+            <li class="select__option" role="option" data-value="dhcc" aria-selected="false">DHCC <small>Dubai Healthcare City</small></li>
+            <li class="select__option" role="option" data-value="haad" aria-selected="false">HAAD <small>Abu Dhabi, UAE</small></li>
+            <li class="select__option" role="option" data-value="moh-uae" aria-selected="false">MOH - UAE <small>Northern Emirates</small></li>
+            <li class="select__option" role="option" data-value="nhra" aria-selected="false">NHRA <small>Bahrain</small></li>
+            <li class="select__option" role="option" data-value="omsb" aria-selected="false">OMSB <small>Oman</small></li>
+            <li class="select__option" role="option" data-value="qchp" aria-selected="false">QCHP <small>Qatar</small></li>
+            <li class="select__option" role="option" data-value="scfhs-sle" aria-selected="false">SCFHS/SLE <small>Saudi Arabia</small></li>
+            <li class="select__option" role="option" data-value="moh-kuwait" aria-selected="false">MOH - Kuwait <small>Kuwait</small></li>
+          </ul>
+        </div>
+        <label class="field-pill searchbar__query">
+          <span class="visually-hidden">Search course</span>
+          <input type="search" name="q" placeholder="Search Course" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="course-list" data-suggest-input>
+          <button class="field-pill__btn" type="submit" aria-label="Search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          </button>
+        </label>
+        <ul class="suggest list-reset" id="course-list" role="listbox" aria-label="Matching packages" hidden data-suggest-list></ul>
+        <!-- DYNAMIC: package index for search suggestions (name, profession, url) — e.g. @json($packages) -->
+        <script type="application/json" id="course-data">[{"n": "Pediatric Surgery", "p": "Doctors", "u": "/packages/pediatric-surgery"}, {"n": "Medical Oncology", "p": "Doctors", "u": "/packages/medical-oncology"}, {"n": "Clinical Biochemistry", "p": "Doctors", "u": "/packages/clinical-biochemistry"}, {"n": "Medical Microbiology", "p": "Doctors", "u": "/packages/medical-microbiology"}, {"n": "Pulmonary Diseases", "p": "Doctors", "u": "/packages/pulmonary-diseases"}, {"n": "Radiation Oncology", "p": "Doctors", "u": "/packages/radiation-oncology"}, {"n": "Endocrinology", "p": "Doctors", "u": "/packages/endocrinology"}, {"n": "Gastroenterology", "p": "Doctors", "u": "/packages/gastroenterology"}, {"n": "Clinical Pathology", "p": "Doctors", "u": "/packages/clinical-pathology"}, {"n": "Radiology / Diagnostic Radiology", "p": "Doctors", "u": "/packages/radiology-diagnostic-radiology"}, {"n": "Psychiatry", "p": "Doctors", "u": "/packages/psychiatry"}, {"n": "Pediatrics", "p": "Doctors", "u": "/packages/pediatrics"}, {"n": "Orthopedic Surgery", "p": "Doctors", "u": "/packages/orthopedic-surgery"}, {"n": "Neurosurgery", "p": "Doctors", "u": "/packages/neurosurgery"}, {"n": "Dermatology", "p": "Doctors", "u": "/packages/dermatology"}, {"n": "Critical Care Medicine", "p": "Doctors", "u": "/packages/critical-care-medicine"}, {"n": "Urology", "p": "Doctors", "u": "/packages/urology"}, {"n": "Rheumatology", "p": "Doctors", "u": "/packages/rheumatology"}, {"n": "Plastic Surgery", "p": "Doctors", "u": "/packages/plastic-surgery"}, {"n": "Neurology", "p": "Doctors", "u": "/packages/neurology"}, {"n": "Nephrology", "p": "Doctors", "u": "/packages/nephrology"}, {"n": "Emergency Medicine", "p": "Doctors", "u": "/packages/emergency-medicine"}, {"n": "General Surgery", "p": "Doctors", "u": "/packages/general-surgery"}, {"n": "Otolaryngology", "p": "Doctors", "u": "/packages/otolaryngology"}, {"n": "Cardiology", "p": "Doctors", "u": "/packages/cardiology"}, {"n": "Family Medicine", "p": "Doctors", "u": "/packages/family-medicine"}, {"n": "Ophthalmology", "p": "Doctors", "u": "/packages/ophthalmology"}, {"n": "Anesthesia", "p": "Doctors", "u": "/packages/anesthesia"}, {"n": "Obstetrics & Gynecology", "p": "Doctors", "u": "/packages/obstetrics-gynecology"}, {"n": "Internal Medicine", "p": "Doctors", "u": "/packages/internal-medicine"}, {"n": "General Practice", "p": "Doctors", "u": "/packages/general-practice"}, {"n": "Pediatric Dentistry", "p": "Dentist", "u": "/packages/pediatric-dentistry"}, {"n": "Periodontics", "p": "Dentist", "u": "/packages/periodontics"}, {"n": "General Dentistry", "p": "Dentist", "u": "/packages/general-dentistry"}, {"n": "Endodontics", "p": "Dentist", "u": "/packages/endodontics"}, {"n": "Orthodontics", "p": "Dentist", "u": "/packages/orthodontics"}, {"n": "Prosthodontics", "p": "Dentist", "u": "/packages/prosthodontics"}, {"n": "Oral and Maxillofacial Surgery", "p": "Dentist", "u": "/packages/oral-and-maxillofacial-surgery"}, {"n": "Dental Hygienist", "p": "Dentist", "u": "/packages/dental-hygienist"}, {"n": "Quick Assessment Test", "p": "Nurses & Allied Health", "u": "/packages/quick-assessment-test"}, {"n": "Hematology Technologist", "p": "Nurses & Allied Health", "u": "/packages/hematology-technologist"}, {"n": "Anesthesia Technologist", "p": "Nurses & Allied Health", "u": "/packages/anesthesia-technologist"}, {"n": "Dialysis Technician", "p": "Nurses & Allied Health", "u": "/packages/dialysis-technician"}, {"n": "Medical Laboratory Technologist", "p": "Nurses & Allied Health", "u": "/packages/medical-laboratory-technologist"}, {"n": "Occupational Therapist", "p": "Nurses & Allied Health", "u": "/packages/occupational-therapist"}, {"n": "Occupational Therapy Technician", "p": "Nurses & Allied Health", "u": "/packages/occupational-therapy-technician"}, {"n": "Clinical Scientists - Hematology", "p": "Nurses & Allied Health", "u": "/packages/clinical-scientists-hematology"}, {"n": "Physiotherapist", "p": "Nurses & Allied Health", "u": "/packages/physiotherapist"}, {"n": "Pharmacy Technician", "p": "Nurses & Allied Health", "u": "/packages/pharmacy-technician"}, {"n": "Clinical Pharmacist", "p": "Nurses & Allied Health", "u": "/packages/clinical-pharmacist"}, {"n": "Xray Technician", "p": "Nurses & Allied Health", "u": "/packages/xray-technician"}, {"n": "Clinical Dietitian", "p": "Nurses & Allied Health", "u": "/packages/clinical-dietitian"}, {"n": "Registered Nurse", "p": "Nurses & Allied Health", "u": "/packages/registered-nurse"}, {"n": "Assistant/General Nurse", "p": "Nurses & Allied Health", "u": "/packages/assistantgeneral-nurse"}, {"n": "Registered Midwife", "p": "Nurses & Allied Health", "u": "/packages/registered-midwife"}, {"n": "Assistant/General Midwife", "p": "Nurses & Allied Health", "u": "/packages/assistantgeneral-midwife"}, {"n": "Radiography Technician", "p": "Nurses & Allied Health", "u": "/packages/radiography-technician"}, {"n": "Physiotherapy Technician", "p": "Nurses & Allied Health", "u": "/packages/physiotherapy-technician"}, {"n": "Radiation Therapist", "p": "Nurses & Allied Health", "u": "/packages/radiation-therapist"}, {"n": "Microbiology Technologist", "p": "Nurses & Allied Health", "u": "/packages/microbiology-technologist"}, {"n": "Medical/Clinical Biochemistry Technologist", "p": "Nurses & Allied Health", "u": "/packages/medicalclinical-biochemistry-technologist"}, {"n": "Nutritionist", "p": "Nurses & Allied Health", "u": "/packages/nutritionist"}, {"n": "Pharmacist", "p": "Nurses & Allied Health", "u": "/packages/pharmacist"}, {"n": "Optometrist", "p": "Nurses & Allied Health", "u": "/packages/optometrist"}, {"n": "Medical Laboratory Technician", "p": "Nurses & Allied Health", "u": "/packages/medical-laboratory-technician"}, {"n": "Anesthesia Technician", "p": "Nurses & Allied Health", "u": "/packages/anesthesia-technician"}, {"n": "Dialysis Technologist", "p": "Nurses & Allied Health", "u": "/packages/dialysis-technologist"}, {"n": "Cardiac Perfusionist", "p": "Nurses & Allied Health", "u": "/packages/cardiac-perfusionist"}, {"n": "Ayurvedic Practitioner", "p": "Alternative Medicine", "u": "/packages/ayurvedic-practitioner"}]</script>
+      </form>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       WELCOME — Smarter preparation
+       ==================================================================== -->
+  <section class="section welcome" aria-labelledby="welcome-title">
+    <div class="container">
+      <div class="split">
+        <div class="split__media">
+          <picture>
+            <source type="image/webp" srcset="assets/img/clinic-team-560.webp 560w, assets/img/clinic-team-1120.webp 1120w" sizes="(min-width: 900px) 560px, 100vw">
+            <img src="assets/img/clinic-team-560.jpg" srcset="assets/img/clinic-team-560.jpg 560w, assets/img/clinic-team-1120.jpg 1120w" sizes="(min-width: 900px) 560px, 100vw" alt="Doctors reviewing AI-generated exam scenarios on a laptop" width="560" height="560" loading="lazy">
+          </picture>
+        </div>
+        <div class="split__copy">
+          <h2 class="t-h2" id="welcome-title"><span class="t-break">Smarter Preparation for</span> <span class="t-break">Your Prometric Success.</span></h2>
+          <div class="split__body">
+            <p class="t-lead"><span>Experience AI-powered Prometric preparation with evolving questions and realistic clinical scenarios.</span> <span class="t-accent">Build clinical judgment, master time management, and approach your exam with confidence.</span></p>
+            <p class="t-body">The most effective way to crack the Prometric exam is no longer just practicing maximum MCQs. It’s practicing the right scenarios. th!nkMCQ® introduces AI-driven question regeneration, a breakthrough technology that recreates exam patterns into real-life clinical scenarios. This ensures that every practice session is fresh, authentic, and aligned with the latest Medical Council standards.</p>
+            <p class="t-body">Our AI-enabled platform ensures you practice with questions that evolve, helping you master time management and clinical judgment on any device. Accurate, authentic, and intelligently updated - th!nkMCQ is your ultimate partner for exam success.</p>
+            <a class="btn" href="#which-exam">Know Your Exam</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       COUNCIL LOGOS
+       ==================================================================== -->
+  <section class="councils" aria-label="Supported medical councils">
+    <div class="container">
+      <picture class="councils__scroll">
+        <source type="image/webp" srcset="assets/img/council-logos.webp">
+        <img class="councils__img" src="assets/img/council-logos.png" width="1600" height="400" loading="lazy"
+             alt="Dubai Healthcare City, Dubai Health Authority, Department of Health Abu Dhabi, Ministry of Health &amp; Prevention UAE, Sharjah Healthcare City, Sharjah Health Authority, OMSB, QCHP, Saudi Commission for Health Specialties, NHRA Bahrain and Ministry of Health Kuwait">
+      </picture>
+      <p class="councils__note">Disclaimer: The above-displayed logos are the property of the respective medical councils. Logos displayed here for illustration purpose only.</p>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       PACKAGES — Choose your profession  (id kept as #serviceslist for existing links)
+       ==================================================================== -->
+  <section class="section section--alt packages" id="serviceslist" aria-labelledby="packages-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="t-h2" id="packages-title">Choose Your Profession</h2>
+        <p class="t-body">Select your profession to explore relevant MCQ packages.</p>
+      </div>
+
+      <div class="tabs" data-tabs>
+        <div class="tabs__list" role="tablist" aria-label="Profession">
+          <button class="tabs__tab" type="button" role="tab" id="tab-doctors" aria-controls="panel-doctors" aria-selected="true" tabindex="0">Doctors</button>
+          <button class="tabs__tab" type="button" role="tab" id="tab-dentist" aria-controls="panel-dentist" aria-selected="false" tabindex="-1">Dentist</button>
+          <button class="tabs__tab" type="button" role="tab" id="tab-nurses-allied-health" aria-controls="panel-nurses-allied-health" aria-selected="false" tabindex="-1">Nurses &amp; Allied Health</button>
+          <button class="tabs__tab" type="button" role="tab" id="tab-alternative-medicine" aria-controls="panel-alternative-medicine" aria-selected="false" tabindex="-1">Alternative Medicine</button>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="panel-doctors" aria-labelledby="tab-doctors" tabindex="0">
+          <!-- DYNAMIC: packages where profession = doctors -->
+          <ul class="pkg-grid list-reset" role="list">
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Pediatric Surgery package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/pediatric-surgery">Pediatric Surgery</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Medical Oncology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/medical-oncology">Medical Oncology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Clinical Biochemistry package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/clinical-biochemistry">Clinical Biochemistry</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Medical Microbiology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/medical-microbiology">Medical Microbiology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Pulmonary Diseases package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/pulmonary-diseases">Pulmonary Diseases</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Radiation Oncology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/radiation-oncology">Radiation Oncology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Endocrinology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/endocrinology">Endocrinology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Gastroenterology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/gastroenterology">Gastroenterology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Clinical Pathology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/clinical-pathology">Clinical Pathology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Radiology / Diagnostic Radiology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/radiology-diagnostic-radiology">Radiology / Diagnostic Radiology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Psychiatry package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/psychiatry">Psychiatry</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$71.67<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Pediatrics package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/pediatrics">Pediatrics</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Orthopedic Surgery package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/orthopedic-surgery">Orthopedic Surgery</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Neurosurgery package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/neurosurgery">Neurosurgery</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Dermatology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/dermatology">Dermatology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$100<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Critical Care Medicine package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/critical-care-medicine">Critical Care Medicine</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Urology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/urology">Urology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Rheumatology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/rheumatology">Rheumatology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Plastic Surgery package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/plastic-surgery">Plastic Surgery</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Neurology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/neurology">Neurology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Nephrology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/nephrology">Nephrology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Emergency Medicine package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/emergency-medicine">Emergency Medicine</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="General Surgery package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/general-surgery">General Surgery</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Otolaryngology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/otolaryngology">Otolaryngology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Cardiology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/cardiology">Cardiology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Family Medicine package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/family-medicine">Family Medicine</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Ophthalmology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/ophthalmology">Ophthalmology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Anesthesia package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/anesthesia">Anesthesia</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$3.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Obstetrics &amp; Gynecology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/obstetrics-gynecology">Obstetrics &amp; Gynecology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Internal Medicine package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/internal-medicine">Internal Medicine</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="General Practice package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/general-practice">General Practice</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$83<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+          </ul>
+          <div class="pkg-more">
+            <button class="btn btn--ghost" type="button" aria-expanded="false" data-show-all>Show all 31 Doctors packages</button>
+          </div>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="panel-dentist" aria-labelledby="tab-dentist" tabindex="0" hidden>
+          <!-- DYNAMIC: packages where profession = dentist -->
+          <ul class="pkg-grid list-reset" role="list">
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Pediatric Dentistry package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/pediatric-dentistry">Pediatric Dentistry</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$70<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Periodontics package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/periodontics">Periodontics</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$70<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="General Dentistry package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/general-dentistry">General Dentistry</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$66.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Endodontics package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/endodontics">Endodontics</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$70<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Orthodontics package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/orthodontics">Orthodontics</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$70<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Prosthodontics package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/prosthodontics">Prosthodontics</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$70<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Oral and Maxillofacial Surgery package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/oral-and-maxillofacial-surgery">Oral and Maxillofacial Surgery</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$70<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Dental Hygienist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/dental-hygienist">Dental Hygienist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$59.67<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="panel-nurses-allied-health" aria-labelledby="tab-nurses-allied-health" tabindex="0" hidden>
+          <!-- DYNAMIC: packages where profession = nurses-allied-health -->
+          <ul class="pkg-grid list-reset" role="list">
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Quick Assessment Test package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/quick-assessment-test">Quick Assessment Test</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$33.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Hematology Technologist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/hematology-technologist">Hematology Technologist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Anesthesia Technologist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/anesthesia-technologist">Anesthesia Technologist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Dialysis Technician package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/dialysis-technician">Dialysis Technician</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$43<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Medical Laboratory Technologist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/medical-laboratory-technologist">Medical Laboratory Technologist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$59.67<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Occupational Therapist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/occupational-therapist">Occupational Therapist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$63<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Occupational Therapy Technician package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/occupational-therapy-technician">Occupational Therapy Technician</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$59.67<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Clinical Scientists - Hematology package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/clinical-scientists-hematology">Clinical Scientists - Hematology</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$63<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Physiotherapist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/physiotherapist">Physiotherapist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$66.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Pharmacy Technician package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/pharmacy-technician">Pharmacy Technician</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$63<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Clinical Pharmacist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/clinical-pharmacist">Clinical Pharmacist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$66.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Xray Technician package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/xray-technician">Xray Technician</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Clinical Dietitian package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/clinical-dietitian">Clinical Dietitian</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Registered Nurse package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/registered-nurse">Registered Nurse</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$66.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Assistant/General Nurse package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/assistantgeneral-nurse">Assistant/General Nurse</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$66.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Registered Midwife package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/registered-midwife">Registered Midwife</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$63<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Assistant/General Midwife package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/assistantgeneral-midwife">Assistant/General Midwife</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$63<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Radiography Technician package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/radiography-technician">Radiography Technician</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Physiotherapy Technician package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/physiotherapy-technician">Physiotherapy Technician</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$63<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Radiation Therapist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/radiation-therapist">Radiation Therapist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Microbiology Technologist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/microbiology-technologist">Microbiology Technologist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Medical/Clinical Biochemistry Technologist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/medicalclinical-biochemistry-technologist">Medical/Clinical Biochemistry Technologist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Nutritionist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/nutritionist">Nutritionist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Pharmacist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/pharmacist">Pharmacist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$66.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Optometrist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/optometrist">Optometrist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$59.67<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Medical Laboratory Technician package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/medical-laboratory-technician">Medical Laboratory Technician</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$59.67<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Anesthesia Technician package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/anesthesia-technician">Anesthesia Technician</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$53<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Dialysis Technologist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/dialysis-technologist">Dialysis Technologist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$36.67<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+            <li class="pkg-card" data-extra hidden>
+              <div class="pkg-card__media ph" role="img" aria-label="Cardiac Perfusionist package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/cardiac-perfusionist">Cardiac Perfusionist</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$48.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+          </ul>
+          <div class="pkg-more">
+            <button class="btn btn--ghost" type="button" aria-expanded="false" data-show-all>Show all 29 Nurses &amp; Allied Health packages</button>
+          </div>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="panel-alternative-medicine" aria-labelledby="tab-alternative-medicine" tabindex="0" hidden>
+          <!-- DYNAMIC: packages where profession = alternative-medicine -->
+          <ul class="pkg-grid list-reset" role="list">
+            <li class="pkg-card">
+              <div class="pkg-card__media ph" role="img" aria-label="Ayurvedic Practitioner package image (placeholder)"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+              <div class="pkg-card__body">
+                <h3 class="pkg-card__title"><a href="/packages/ayurvedic-practitioner">Ayurvedic Practitioner</a></h3>
+                <p class="t-overline pkg-card__from">Starting from</p>
+                <p class="pkg-card__price"><span class="pkg-card__amount">$56.33<sup>*</sup></span><span class="pkg-card__per">/ month</span></p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="t-footnote packages__note">* Price of the 1-month plan. 3 and 6 month plans are on the package page.</p>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       WHY AI-ENABLED PREP
+       ==================================================================== -->
+  <section class="section ai-prep" id="ai-prep" aria-labelledby="ai-title">
+    <div class="container">
+      <div class="ai-intro">
+        <h2 class="t-h2" id="ai-title"><span class="t-break">Why AI-Enabled Prep is</span> <span class="t-break t-accent">Your Winning Edge</span></h2>
+        <p class="t-body">In the modern examination landscape, Medical Councils have moved away from simple fact-recall. Today’s exams test your Competency - your ability to apply knowledge to a patient’s unique situation.</p>
+        <p class="t-body">By combining the world's largest MCQ databank with advanced AI technology, th!nkMCQ® has built the first truly adaptive learning ecosystem. Our platform decodes the complexity of modern medical licensing, turning years of exam data into a dynamic simulator that prepares you for every variable an examiner might throw your way.</p>
+      </div>
+
+      <article class="feature-row">
+        <div class="feature-row__copy">
+          <span class="feature-row__num">01</span>
+          <h3 class="t-title">Dynamic Scenario Generation</h3>
+          <p class="t-body">Our AI takes core concepts and recreates them into unique case studies, preventing "pattern memorization" and building true competency.</p>
+          <a class="btn" href="#serviceslist">Explore Demo</a>
+        </div>
+        <div class="feature-row__media ph ph--soft" role="img" aria-label="Illustration placeholder: dynamic scenario generation"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+      </article>
+
+      <article class="feature-row feature-row--reverse">
+        <div class="feature-row__copy">
+          <span class="feature-row__num">02</span>
+          <h3 class="t-title">Adaptive Difficulty</h3>
+          <p class="t-body">The platform identifies your weak areas and uses AI to generate more practice cases in those specific subjects.</p>
+          <a class="btn" href="#serviceslist">Try Scenario Rebuild</a>
+        </div>
+        <div class="feature-row__media ph ph--soft" role="img" aria-label="Illustration placeholder: adaptive difficulty"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+      </article>
+
+      <article class="feature-row">
+        <div class="feature-row__copy">
+          <span class="feature-row__num">03</span>
+          <h3 class="t-title">Real-Exam Mirroring</h3>
+          <p class="t-body">Experience the exact interface and question logic used by modern Medical Councils.</p>
+          <a class="btn" href="#serviceslist">Practice with AI</a>
+        </div>
+        <div class="feature-row__media ph ph--soft" role="img" aria-label="Illustration placeholder: real-exam mirroring"><svg aria-hidden="true"><use href="#i-image"/></svg></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       WHY AI SCENARIO RECONSTRUCTION
+       ==================================================================== -->
+  <section class="section reconstruct" aria-labelledby="recon-title">
+    <div class="container container--wide">
+      <div class="section-head container--narrow" style="margin-inline:auto">
+        <h2 class="t-h2" id="recon-title"><span class="t-break">Why AI Scenario Reconstruction</span> <span class="t-break t-accent">Improves Your Exam Score</span></h2>
+        <p class="t-body">Designed for DHA, MOH, DOH, and other Gulf Countries’ Medical Council Licensing Exams.</p>
+      </div>
+      <div class="video-block">
+        <div class="video-block__media">
+          <picture>
+            <source type="image/webp" srcset="assets/img/scenario-video-600.webp">
+            <img src="assets/img/scenario-video-600.jpg" alt="" width="600" height="800" loading="lazy">
+          </picture>
+          <!-- DEV: open the explainer video (modal or YouTube embed) -->
+          <button class="play-btn" type="button" aria-label="Play video: how AI scenario reconstruction works" data-video="">
+            <svg aria-hidden="true"><use href="#i-play"/></svg>
+          </button>
+        </div>
+        <ul class="tiles list-reset" role="list">
+          <li class="tile"><span class="tile__icon"><svg class="icon icon--md" aria-hidden="true"><use href="#i-shuffle"/></svg></span><h3 class="tile__title">Dynamic Cases</h3><p class="t-body">AI regenerates static questions into live clinical scenarios.</p></li>
+          <li class="tile"><span class="tile__icon"><svg class="icon icon--md" aria-hidden="true"><use href="#i-scan"/></svg></span><h3 class="tile__title">Pattern Mirroring</h3><p class="t-body">Matches exact 2026 DHA and Prometric exam logic.</p></li>
+          <li class="tile"><span class="tile__icon"><svg class="icon icon--md" aria-hidden="true"><use href="#i-brain"/></svg></span><h3 class="tile__title">Active Reasoning</h3><p class="t-body">Eliminates memorization by focusing on critical clinical judgment.</p></li>
+          <li class="tile"><span class="tile__icon"><svg class="icon icon--md" aria-hidden="true"><use href="#i-timer"/></svg></span><h3 class="tile__title">Score Optimization</h3><p class="t-body">Builds time-management skills through realistic case simulation.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       WHICH EXAM
+       ==================================================================== -->
+  <section class="section which-exam" id="which-exam" aria-labelledby="exam-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <h2 class="t-h2" id="exam-title"><span class="t-break">Which exam are you</span> <span class="t-break t-accent">preparing for?</span></h2>
+        <p class="t-body">Every exam includes past questions, analytics and explanations</p>
+      </div>
+      <ul class="exam-grid list-reset" role="list">
+        <li class="exam-card"><span class="exam-card__region">Dubai, UAE</span><h3 class="exam-card__code">DHA-GP</h3><p class="exam-card__name">Dubai Health Authority GP Exam</p><div class="exam-card__cta"><a class="btn" href="/license/dha" aria-label="Practice now for DHA-GP">Practice Now</a></div></li>
+        <li class="exam-card"><span class="exam-card__region">Abu Dhabi, UAE</span><h3 class="exam-card__code">DOH-GP</h3><p class="exam-card__name">Department of Health GP Exam</p><div class="exam-card__cta"><a class="btn" href="/license/haad" aria-label="Practice now for DOH-GP">Practice Now</a></div></li>
+        <li class="exam-card"><span class="exam-card__region">Ajman, RAK, UAQ &amp; Fujairah</span><h3 class="exam-card__code">MOHAP-GP</h3><p class="exam-card__name">Ministry of Health and Prevention GP Exam</p><div class="exam-card__cta"><a class="btn" href="/license/moh-uae" aria-label="Practice now for MOHAP-GP">Practice Now</a></div></li>
+        <li class="exam-card"><span class="exam-card__region">Oman</span><h3 class="exam-card__code">OMSB-GP</h3><p class="exam-card__name">Oman Medical Specialty Board GP Exam</p><div class="exam-card__cta"><a class="btn" href="/license/omsb" aria-label="Practice now for OMSB-GP">Practice Now</a></div></li>
+        <li class="exam-card"><span class="exam-card__region">Saudi Arabia</span><h3 class="exam-card__code">SMLE</h3><p class="exam-card__name">Saudi Medical Licensure Examination</p><div class="exam-card__cta"><a class="btn" href="/license/scfhs-sle" aria-label="Practice now for SMLE">Practice Now</a></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       GETTING STARTED
+       ==================================================================== -->
+  <section class="section" aria-labelledby="start-title">
+    <div class="container">
+      <div class="split">
+        <div class="split__media"><picture><source type="image/webp" srcset="assets/img/clinic-team-560.webp 560w, assets/img/clinic-team-1120.webp 1120w" sizes="(min-width: 900px) 560px, 100vw"><img src="assets/img/clinic-team-560.jpg" srcset="assets/img/clinic-team-560.jpg 560w, assets/img/clinic-team-1120.jpg 1120w" sizes="(min-width: 900px) 560px, 100vw" alt="" width="560" height="560" loading="lazy"></picture></div>
+        <div class="split__copy">
+          <h2 class="t-h2" id="start-title"><span class="t-break">Getting started with</span> <span class="t-break t-accent">th!nkMCQ®</span></h2>
+          <div class="split__body">
+            <p class="t-body">A quick overview of where to start in th!nkMCQ®. To access the world's largest and most authentic MCQ databank for GULF Medical Council Examinations you need to choose any of the MCQ packages listed in this website. Once you do, you’ll find that it’s so much easier than you ever thought was possible to get the passing score for GULF Medical Council Exam.</p>
+            <a class="btn" href="#serviceslist">Choose a Package</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       ABOUT
+       ==================================================================== -->
+  <section class="section" id="aboutus" aria-labelledby="about-title">
+    <div class="container">
+      <div class="split split--reverse">
+        <div class="split__media"><picture><source type="image/webp" srcset="assets/img/clinic-team-560.webp 560w, assets/img/clinic-team-1120.webp 1120w" sizes="(min-width: 900px) 560px, 100vw"><img src="assets/img/clinic-team-560.jpg" srcset="assets/img/clinic-team-560.jpg 560w, assets/img/clinic-team-1120.jpg 1120w" sizes="(min-width: 900px) 560px, 100vw" alt="" width="560" height="560" loading="lazy"></picture></div>
+        <div class="split__copy">
+          <h2 class="t-h2" id="about-title"><span class="t-break">About</span> <span class="t-break t-accent">th!nkMCQ®</span></h2>
+          <div class="split__body">
+            <p class="t-body">th!nkMCQ® is the subsidiary brand of SOUVENIR INTERNATIONAL™, the largest healthcare consultancy in the Gulf Head office in UAE and operations in India. SOUVENIR INTERNATIONAL™ offers a wide array of services to businesses, individuals, and investors in the healthcare sector.</p>
+            <p class="t-body">You are just one click away from the Largest MCQ bank of previous exam with real time unlimited MOCK TEST.</p>
+            <div class="btn-row">
+              <a class="btn" href="#serviceslist">Start Your Mock Test</a>
+              <a class="btn btn--ghost" href="https://www.souvenirintl.com" target="_blank" rel="noopener">Visit Souvenir International</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       MEDICAL COUNCIL STUDY MATERIALS
+       ==================================================================== -->
+  <section class="section" aria-labelledby="materials-title">
+    <div class="container">
+      <div class="split">
+        <div class="split__media"><picture><source type="image/webp" srcset="assets/img/clinic-team-560.webp 560w, assets/img/clinic-team-1120.webp 1120w" sizes="(min-width: 900px) 560px, 100vw"><img src="assets/img/clinic-team-560.jpg" srcset="assets/img/clinic-team-560.jpg 560w, assets/img/clinic-team-1120.jpg 1120w" sizes="(min-width: 900px) 560px, 100vw" alt="" width="560" height="560" loading="lazy"></picture></div>
+        <div class="split__copy">
+          <h2 class="t-h2" id="materials-title"><span class="t-break">Medical Council</span> <span class="t-break t-accent">Study Materials</span></h2>
+          <div class="split__body">
+            <p class="t-body">Dubai Healthcare Authority (DHA Exam), Ministry of Health UAE (MOH Exam), Health Authority Abu Dhabi (HAAD Exam), Ministry of Health – Sultanate of Oman (OMSB Exam), Qatar Council for Healthcare Practitioners (QCHP Qatar Prometric Exam), Saudi Commission for Health Specialties (SCFHS Exam / SLE Exam), Ministry of Health - Kuwait and more…</p>
+            <p class="t-body">The Computer Based Test (CBT) is an assessment and qualifying exam for Doctors, Nurses and other Health Specialists and technicians who want to work in the United Arab Emirates, Kingdom of Saudi Arabia, Oman, Qatar, Kuwait.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       WHY CHOOSE US
+       ==================================================================== -->
+  <section class="section" id="whychoose" aria-labelledby="why-title">
+    <div class="container">
+      <div class="split split--reverse">
+        <div class="split__media"><picture><source type="image/webp" srcset="assets/img/clinic-team-560.webp 560w, assets/img/clinic-team-1120.webp 1120w" sizes="(min-width: 900px) 560px, 100vw"><img src="assets/img/clinic-team-560.jpg" srcset="assets/img/clinic-team-560.jpg 560w, assets/img/clinic-team-1120.jpg 1120w" sizes="(min-width: 900px) 560px, 100vw" alt="" width="560" height="560" loading="lazy"></picture></div>
+        <div class="split__copy">
+          <h2 class="t-h2" id="why-title">Why Choose <span class="t-accent">th!nkMCQ®</span></h2>
+          <div class="benefits">
+            <div class="benefit">
+              <h3 class="benefit__title">Proven to work</h3>
+              <p class="t-body">Our study material is proven to help many professionals to achieve a higher score. Our materials are updated from time to time as per the Professional qualification requirement update of each medical council and keep practicing, you will clear the license examinations.</p>
+            </div>
+            <div class="benefit">
+              <h3 class="benefit__title">Expert Research Team</h3>
+              <p class="t-body">Being one of the largest Health care consultants in the Middle east, our organization is closely associated with all relevant medical council and updated with its respective exam and its protocol. We have an in-house research team of skilled professionals from the healthcare field who prepare the MCQs which are subject wise for organized preparation, which gives clear and authentic organized material in MCQ format.</p>
+            </div>
+            <div class="benefit">
+              <h3 class="benefit__title">Quick &amp; Easy Support</h3>
+              <p class="t-body">Our website and platform are well equipped with ultramodern facilities with top security measures to ensure the transactions are safeguarded in all means, and our expert team to give 100 % support with commitment. Your accesses of MCQ’s practice are available on any device at any anywhere and anytime. Start getting ready for Prometric exams in Gulf countries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SERVICES
+       ==================================================================== -->
+  <section class="section section--alt services" id="service" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head services__intro">
+        <h2 class="t-h2" id="services-title">Services</h2>
+        <p class="t-body">We provide a range of services from online test preparation for Computer Based Test (CBT) exams conducted by various platforms assigned by respective medical councils. We have professionals who specialize in various medical departments. And they prepare the MCQs which are subject wise for organized preparation. We work to develop a personal relationship with you and we believe that is required to develop a professional resume that emphasizes your skills and experience to get you noticed by an employer.</p>
+      </div>
+
+      <div class="service-block">
+        <h3 class="t-h2">Study Materials for Medical Council Exams in Gulf Countries</h3>
+        <div class="service-block__cols">
+          <div>
+            <p class="t-body">A medical licensing examination in any foreign country involves a lot of procedures. It may vary from country to country. Preparing for the Computer Based Test (CBT) requires a lot of determination, a positive attitude, willingness to learn, and of course, the right, accurate, and updated preparatory materials. With a myriad of options available online, one can get confused with the choices.</p>
+            <p class="t-body">th!nkMCQ® is the best choice when you want to prepare for Computer Based Test (CBT) in Gulf Countries. Our MCQ's consists of different multiple-choice questions, correct answers, and explanations. The more questions you solve and the more you are familiar with the type and nature of the question being asked. All questions included in our MCQ's are updated from time to time with the correct answers and explanations. Subscribe now and start the real time preparation for your GULF Medical Council Examinations.</p>
+          </div>
+          <div>
+            <p class="t-body">Our Computer Based Test (CBT) MCQs Questions are helpful for all the healthcare professionals like Doctors, Dentist, Nurses, and all Allied health professionals like Pharmacist, Physiotherapist, Radiographers, Medical Laboratory Technician, Medical Lab Technologist, and General Dentistry. The accurate and updated MCQs will help you to prepare for your upcoming CBT, whether its DHA Exam, DHCC Exam, MOH Exam, HAAD Exam in the United Arab Emirates, OMSB (Oman Medical Speciality Board) in Oman, Saudi Commission for Health Specialties (SCHS Exam / SLE Exam), Qatar Council for Healthcare Practitioners (QCHP Qatar Prometric Exam), NHRA (National Health Regulatory Authority) in Bahrain and Ministry of Health - Kuwait. Start your Prometric exams test preparation today.</p>
+            <div><a class="btn" href="#serviceslist">Subscribe Now</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-block">
+        <h3 class="t-h2">Comprehensive Licensing &amp; Documentation Support for Nurses and Allied Health Professionals</h3>
+        <div class="service-block__cols">
+          <div>
+            <p class="t-body">Beyond elite exam preparation, th!nkMCQ® now offers end-to-end Documentation and Licensing Services specifically tailored for Nurses and Allied Healthcare Professionals. We understand that navigating the bureaucratic requirements of various medical councils can be overwhelming; therefore, our specialists manage the entire documentation workflow—from initial eligibility and DataFlow verification to final exam scheduling.</p>
+          </div>
+          <div>
+            <p class="t-body">When you entrust us with your documentation process, you receive more than just administrative support, you gain a competitive edge. To ensure your career transition is seamless, every professional utilizing our documentation services receives unlimited access to our premium study materials. This integrated approach ensures that while we handle the complexities of your pre-and-post approval charges and council registrations, you can remain focused on mastering the competency-based case studies required for first-attempt success.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       TESTIMONIALS
+       ==================================================================== -->
+  <section class="section section--dark testimonials" aria-labelledby="quotes-title">
+    <div class="container">
+      <div class="rail-head">
+        <div>
+          <h2 class="rail-head__title" id="quotes-title">What our students have to say</h2>
+        </div>
+        <div class="rail-controls">
+          <button class="rail-btn" type="button" aria-label="Previous testimonials" data-rail-prev><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+          <button class="rail-btn" type="button" aria-label="Next testimonials" data-rail-next><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <!-- DYNAMIC: testimonials loop (name, profession, council, rating, quote, photo) -->
+    <div class="rail" data-rail tabindex="0" role="region" aria-label="Student testimonials">
+      <figure class="quote-card">
+        <figcaption class="quote-card__who">
+          <span class="avatar " aria-hidden="true">GP</span>
+          <span><span class="quote-card__name t-break">Student name</span><span class="quote-card__role t-break">General Practitioner · DHA</span></span>
+        </figcaption>
+        <blockquote class="quote-card__text"><p>Student review goes here: the exam they cleared, how the scenario-based practice changed their preparation, and how long it took.</p></blockquote>
+      </figure>
+      <figure class="quote-card">
+        <figcaption class="quote-card__who">
+          <span class="avatar avatar--red" aria-hidden="true">RN</span>
+          <span><span class="quote-card__name t-break">Student name</span><span class="quote-card__role t-break">Registered Nurse · SCFHS</span></span>
+        </figcaption>
+        <blockquote class="quote-card__text"><p>Student review goes here: what the mock tests and timed practice did for their time management on exam day.</p></blockquote>
+      </figure>
+      <figure class="quote-card">
+        <figcaption class="quote-card__who">
+          <span class="avatar avatar--cyan" aria-hidden="true">PH</span>
+          <span><span class="quote-card__name t-break">Student name</span><span class="quote-card__role t-break">Pharmacist · MOH UAE</span></span>
+        </figcaption>
+        <blockquote class="quote-card__text"><p>Student review goes here: how the answer explanations helped them understand the reasoning behind each question.</p></blockquote>
+      </figure>
+      <figure class="quote-card">
+        <figcaption class="quote-card__who">
+          <span class="avatar " aria-hidden="true">DN</span>
+          <span><span class="quote-card__name t-break">Student name</span><span class="quote-card__role t-break">General Dentistry · DHA</span></span>
+        </figcaption>
+        <blockquote class="quote-card__text"><p>Student review goes here: choosing the right package and practising on their weak subjects.</p></blockquote>
+      </figure>
+      <figure class="quote-card">
+        <figcaption class="quote-card__who">
+          <span class="avatar avatar--red" aria-hidden="true">PT</span>
+          <span><span class="quote-card__name t-break">Student name</span><span class="quote-card__role t-break">Physiotherapist · QCHP</span></span>
+        </figcaption>
+        <blockquote class="quote-card__text"><p>Student review goes here: their experience with the documentation and licensing support alongside the study material.</p></blockquote>
+      </figure>
+      <figure class="quote-card">
+        <figcaption class="quote-card__who">
+          <span class="avatar avatar--cyan" aria-hidden="true">IM</span>
+          <span><span class="quote-card__name t-break">Student name</span><span class="quote-card__role t-break">Internal Medicine · OMSB</span></span>
+        </figcaption>
+        <blockquote class="quote-card__text"><p>Student review goes here: how the real-exam interface prepared them for the Prometric test.</p></blockquote>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       BLOG
+       ==================================================================== -->
+  <section class="section blog" aria-labelledby="blog-title">
+    <div class="container">
+      <div class="rail-head">
+        <h2 class="rail-head__title" id="blog-title">From our Blog</h2>
+        <a class="link-arrow" href="/blog">View all articles <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <!-- DYNAMIC: latest 5 posts -->
+      <ul class="blog-grid list-reset" role="list">
+        <li>
+          <a class="blog-card" href="/blog/essential-tips-for-a-stress-free-gulf-medical-council-exam-experience">
+            <div class="blog-card__media">
+              <picture><source type="image/webp" srcset="assets/img/blog-1-640.webp"><img src="assets/img/blog-1-640.jpg" alt="" width="600" height="400" loading="lazy"></picture>
+              <time class="blog-card__date" datetime="2023-06-29">29 Jun 2023</time>
+            </div>
+            <h3 class="blog-card__title">Essential Tips for a Stress-Free Gulf Medical Council Exam Experience</h3>
+            <span class="blog-card__more">Read More</span>
+          </a>
+        </li>
+        <li>
+          <a class="blog-card" href="/blog/common-mistakes-to-avoid-when-taking-gulf-medical-council-exams">
+            <div class="blog-card__media">
+              <picture><source type="image/webp" srcset="assets/img/blog-2-640.webp"><img src="assets/img/blog-2-640.jpg" alt="" width="600" height="400" loading="lazy"></picture>
+              <time class="blog-card__date" datetime="2023-02-21">21 Feb 2023</time>
+            </div>
+            <h3 class="blog-card__title">Common Mistakes to Avoid When Taking Gulf Medical Council Exams</h3>
+            <span class="blog-card__more">Read More</span>
+          </a>
+        </li>
+        <li>
+          <a class="blog-card" href="/blog/preparing-for-the-dha-exam-this-is-for-you">
+            <div class="blog-card__media">
+              <picture><source type="image/webp" srcset="assets/img/blog-3-640.webp"><img src="assets/img/blog-3-640.jpg" alt="" width="600" height="400" loading="lazy"></picture>
+              <time class="blog-card__date" datetime="2022-09-28">28 Sep 2022</time>
+            </div>
+            <h3 class="blog-card__title">Preparing for the DHA Exam? This is for you!</h3>
+            <span class="blog-card__more">Read More</span>
+          </a>
+        </li>
+        <li>
+          <a class="blog-card" href="/blog/how-to-pass-the-haad-exam-easily-on-the-first-attempt">
+            <div class="blog-card__media">
+              <picture><source type="image/webp" srcset="assets/img/blog-4-640.webp"><img src="assets/img/blog-4-640.jpg" alt="" width="600" height="400" loading="lazy"></picture>
+              <time class="blog-card__date" datetime="2022-04-18">18 Apr 2022</time>
+            </div>
+            <h3 class="blog-card__title">How to pass the HAAD exam easily on the first attempt?</h3>
+            <span class="blog-card__more">Read More</span>
+          </a>
+        </li>
+        <li>
+          <a class="blog-card" href="/blog/step-by-step-procedure-for-getting-a-prometric-exam-for-your-scfhs-license">
+            <div class="blog-card__media">
+              <picture><source type="image/webp" srcset="assets/img/blog-5-640.webp"><img src="assets/img/blog-5-640.jpg" alt="" width="600" height="400" loading="lazy"></picture>
+              <time class="blog-card__date" datetime="2021-07-14">14 Jul 2021</time>
+            </div>
+            <h3 class="blog-card__title">Step by Step procedure for getting a prometric exam for your SCFHS License</h3>
+            <span class="blog-card__more">Read More</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       NEWSLETTER
+       ==================================================================== -->
+  <section class="section section--brand" aria-labelledby="news-title">
+    <div class="container">
+      <div class="newsletter">
+        <h2 class="newsletter__title" id="news-title">Stay up-to-date with developments by subscribing to our newsletter</h2>
+        <!-- DEV: point action at the existing newsletter route and add the CSRF field -->
+        <form class="newsletter__form" action="/newsletter" method="post" novalidate data-newsletter>
+          <label class="field-pill">
+            <span class="visually-hidden">Email address</span>
+            <input type="email" name="email" placeholder="Enter Your Email Here" autocomplete="email" required>
+            <button class="field-pill__btn" type="submit" aria-label="Subscribe">
+              <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+            </button>
+          </label>
+          <p class="newsletter__msg" role="status" aria-live="polite" data-newsletter-msg></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================================================================
+     FOOTER  (shared partial)
+     ====================================================================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__brand">
+      <img class="site-footer__logo" src="assets/logos/thinkmcq-footer.svg" alt="th!nkMCQ® — Your search for World's largest and most Authentic MCQ Data bank for Gulf's Medical Council exams" width="300" height="106" loading="lazy">
+      <a class="site-footer__house" href="https://www.souvenirintl.com" target="_blank" rel="noopener">
+        <img src="assets/logos/souvenir.svg" alt="From the house of Souvenir International — Your Trusted Healthcare Consultant" width="230" height="105" loading="lazy">
+      </a>
+      <picture>
+        <source type="image/webp" srcset="assets/img/emirates-expo.webp">
+        <img class="site-footer__accred" src="assets/img/emirates-expo.png" width="1600" height="663" loading="lazy" alt="The Emirates, Expo 2020 Dubai and Gulf medical council logos. Disclaimer: the logos are the property of the respective medical councils, displayed for illustration only.">
+      </picture>
+      <div class="site-footer__contact">
+        <a href="mailto:info@thinkmcq.com">info@thinkmcq.com</a>
+      </div>
+      <nav class="site-footer__legal" aria-label="Legal">
+        <a href="/privacy-policy">Privacy Policy &amp; Disclaimer</a><span aria-hidden="true">|</span><a href="/terms-condition">Terms and Conditions</a>
+      </nav>
+      <img class="site-footer__pay" src="assets/logos/payment-partners.svg" alt="Payments secured by Axis Bank, CCAvenue and Razorpay — Mastercard, Visa, RuPay, UPI, Paytm, Google Pay, PhonePe, BharatPe" width="400" height="61" loading="lazy">
+    </div>
+    <div class="site-footer__bar">
+      <div class="site-footer__copy">
+        <span>Copyright <span data-year>2026</span> ThinkMCQ®. All rights reserved.</span>
+        <span>Powered By Phitany.</span>
+      </div>
+      <ul class="social list-reset" role="list" aria-label="th!nkMCQ on social media">
+        <li><a href="https://www.facebook.com/thinkmcq" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.instagram.com/thinkmcq/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/thinkmcq/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li><a href="https://www.youtube.com/channel/UCHJeHx60pII5mSPofLtSdPg" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+        <li><a href="https://twitter.com/ThinkMcq" target="_blank" rel="noopener" aria-label="X (opens in a new tab)"><svg aria-hidden="true"><use href="#i-x"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp support (live site has "th!nkMCQ Chat Support" — DEV: add the real number) -->
+<a class="wa-fab" href="https://api.whatsapp.com/send" target="_blank" rel="noopener" aria-label="Chat with th!nkMCQ support on WhatsApp">
+  <svg aria-hidden="true"><use href="#i-chat"/></svg><span>24×7 Support</span>
+</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
