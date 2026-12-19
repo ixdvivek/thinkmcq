@@ -13,7 +13,7 @@ Everything below the hero is shared, so both options use the same components and
 
 ### Option B interactions (js/option-b.js)
 - Headline words rise in; panel, doctor and bubble enter in sequence.
-- The thought bubble types the questions in `#think-questions` (JSON), then walks A–D and settles on one option, then moves on.
+- Two people (Figma "img 1" and "img 2") cross-fade every 6s. Each `[data-slide]` carries its bubble question (`data-question`) and the bubble's desktop x-offset (`data-bubble-x`); the bubble glides there and its text cross-fades.
 - Hovering or focusing an exam chip makes the bubble ask about that exam (`data-think` on each chip).
 - Idle float, sparkle twinkle and mouse parallax on wide screens; scroll reveals further down the page.
 - All motion is off for `prefers-reduced-motion`; without JS the hero is fully static and readable.

@@ -117,8 +117,11 @@
   background: var(--sand-100);
   overflow: hidden;
 }
-.hero-b__doctor { position: absolute; bottom: 0; left: 50%; translate: -38% 0; width: min(62vw, 340px); }
-.hero-b__doctor img { width: 100%; height: auto; }
+/* People (slides). Only the active one is visible; GSAP cross-fades between them */
+.hero-b__person { position: absolute; bottom: 0; left: 50%; translate: -38% 0; width: min(62vw, 340px); opacity: 0; visibility: hidden; }
+.hero-b__person.is-active { opacity: 1; visibility: visible; }
+.hero-b__person img { width: 100%; height: auto; }
+.hero-b__person--guy { width: min(60vw, 324px); }
 
 /* Thought bubble — fixed 341×162 artboard from Figma; the wrapper scales it on small screens */
 .thought-wrap {
@@ -131,20 +134,15 @@
 .thought { position: relative; width: 341px; height: 162px; transform-origin: 85% 100%; }
 .thought__shape { position: absolute; inset: 0; width: 341px; height: 162px; overflow: visible; filter: drop-shadow(16px 24px 24px rgba(0, 0, 0, 0.2)); }
 .thought__spark { position: absolute; left: 43px; top: -19px; width: 32px; height: 32px; }
+.thought__copy { position: absolute; left: 33px; top: 29px; width: 290px; height: 96px; }
 .thought__text {
-  position: absolute; left: 33px; top: 29px; width: 290px;
+  position: absolute; inset: 0 0 auto 0;
   font-family: var(--font-body);
   font-size: 21px; line-height: 24px; letter-spacing: 0.3px;
   color: var(--white);
   text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25);
   text-wrap: pretty;
 }
-.thought__text.is-typing::after {
-  content: ""; display: inline-block; width: 2px; height: 0.95em; margin-left: 2px;
-  background: currentColor; vertical-align: -0.1em;
-  animation: caret 0.8s steps(1) infinite;
-}
-@keyframes caret { 50% { opacity: 0; } }
 @media (max-width: 479.98px) { .thought-wrap { --bubble-scale: 0.86; } }
 
 /* Desktop: true split layout like the Figma frame (1640 artboard → vw values) */
@@ -155,23 +153,28 @@
   .hero-b__copy { align-content: center; padding-block: var(--space-10) var(--space-14); padding-right: var(--space-10); }
   .hero-b__stage { position: static; min-height: 0; margin: 0; background: none; overflow: visible; }
   /* Figma: 607 wide, left edge 179px into the panel, sitting on the search band */
-  .hero-b__doctor { left: calc(50% + 10.9vw); translate: none; width: clamp(420px, 37vw, 640px); }
+  .hero-b__person { translate: none; }
+  .hero-b__person--doctor { left: calc(50% + 10.9vw); width: clamp(420px, 37vw, 640px); }
+  /* Figma img 2: 577 wide, 121px into the panel */
+  .hero-b__person--guy { left: calc(50% + 7.4vw); width: clamp(400px, 35.2vw, 610px); }
   /* Figma: bubble at x 725 / y 185 on a 1640 frame → 95px left of the panel */
-  .thought-wrap { top: calc(var(--header-h) + clamp(24px, 3.6vw, 57px)); left: calc(50% - 5.8vw); }
+  .thought-wrap { top: calc(var(--header-h) + clamp(24px, 3.6vw, 57px)); left: calc(50% + var(--bubble-x, -6.34vw)); }
 }
-@media (min-width: 1024px) and (max-height: 820px) { .hero-b__doctor { width: clamp(380px, 31vw, 560px); } }
+@media (min-width: 1024px) and (max-height: 820px) { .hero-b__person--doctor { width: clamp(380px, 31vw, 560px); } .hero-b__person--guy { width: clamp(360px, 29.5vw, 530px); } }
 @media (max-width: 1023.98px) {
   .hero-b__stage { min-height: calc(50vw * 1.27 + 24px); }
-  .hero-b__doctor { left: 58%; width: 50vw; }
+  .hero-b__person { left: 58%; width: 50vw; }
+  .hero-b__person--guy { width: 48vw; }
 }
 @media (max-width: 479.98px) {
   .hero-b__stage { min-height: 460px; }
-  .hero-b__doctor { left: 66%; width: 66%; }
+  .hero-b__person { left: 66%; width: 66%; }
+  .hero-b__person--guy { left: 60%; width: 63%; }
 }
 
 /* Hide hero pieces before GSAP takes over (class set inline in <head>; removed by option-b.js, with a fallback) */
 .b-anim .hero-b__title .wi { transform: translateY(110%); }
-.b-anim [data-reveal], .b-anim .exam-chip, .b-anim .thought, .b-anim [data-doctor] { opacity: 0; }
+.b-anim [data-reveal], .b-anim .exam-chip, .b-anim .thought, .b-anim .hero-b__person { opacity: 0; }
 
 /* ---------- Search band (full width at rest, compact pill when stuck) ---------- */
 .hero-search--band { margin-top: 0; top: calc(var(--space-3) - var(--space-6)); background: var(--grad-band); padding-block: var(--space-6); }

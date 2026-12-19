@@ -269,15 +269,20 @@
               <path d="M349 24C362.255 24 373 34.7452 373 48V118.3C373 139.121 356.121 156 335.3 156H324.298C316.761 156 309.871 160.258 306.5 167L305.267 169.466C302.652 174.696 297.306 178 291.459 178C288.234 178 285.09 176.99 282.469 175.112L266.238 163.484C259.445 158.617 251.298 156 242.942 156H72C49.9086 156 32 138.091 32 116V64C32 41.9086 49.9086 24 72 24H349Z" fill="url(#think-grad)"/>
             </svg>
             <img class="thought__spark" src="assets/v2/sparkle-bubble.svg" alt="" width="32" height="32" data-twinkle>
-            <p class="thought__text" data-thought-text>Who can guide me on the accurate pattern of Gulf's Medical Council Exam?</p>
+            <div class="thought__copy">
+              <p class="thought__text" data-thought-text>Who can guide me on the accurate pattern of Gulf's Medical Council Exam?</p>
+              <p class="thought__text" data-thought-text-alt aria-hidden="true"></p>
+            </div>
           </div>
         </div>
-        <!-- Questions the bubble cycles through (from the live site's hero slides) -->
-        <script type="application/json" id="think-questions">["Who can guide me on the accurate pattern of Gulf's Medical Council Exam?","I got my dream job in Dubai. How do I clear the Medical Council Exam quickly?","Which MCQs match the latest Prometric pattern?"]</script>
-
-        <picture class="hero-b__doctor" data-doctor>
+        <!-- Slides: each person has the question shown in the bubble and the bubble's x-offset (Figma "img 1" / "img 2") -->
+        <picture class="hero-b__person hero-b__person--doctor is-active" data-slide data-question="Who can guide me on the accurate pattern of Gulf's Medical Council Exam?" data-bubble-x="-6.34vw">
           <source type="image/webp" srcset="assets/v2/doctor.webp">
-          <img src="assets/v2/doctor.png" alt="A doctor thinking about her Prometric exam" width="991" height="1254" fetchpriority="high">
+          <img src="assets/v2/doctor.png" alt="" width="991" height="1254" fetchpriority="high">
+        </picture>
+        <picture class="hero-b__person hero-b__person--guy" data-slide data-question="I got my dream job in Dubai. How do I clear the Medical Council Exam quickly?" data-bubble-x="-3.17vw">
+          <source type="image/webp" srcset="assets/v2/guy.webp">
+          <img src="assets/v2/guy.png" alt="" width="701" height="883" loading="lazy">
         </picture>
       </div>
     </div>
