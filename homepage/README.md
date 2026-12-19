@@ -2,6 +2,22 @@
 
 Static, framework-free HTML/CSS/JS build of the Figma file **"ThinkMCQ – Phitany" → ThinkMCQ • Homepage Redesign Dec 2026 • Web**, made responsive for every common breakpoint. Content comes from the live site (thinkmcqtest.phitanydev.in).
 
+## Two options
+
+| Page | What's different |
+|---|---|
+| `index.html` (Option A) | Dark photo hero, 42dot Sans headings |
+| `index-b.html` (Option B) | Figtree throughout, split "think" hero (doctor + animated thought bubble), centred header, gradient search band, individual council logos. Adds `css/option-b.css`, `js/option-b.js` and GSAP 3.12.5 from cdnjs |
+
+Everything below the hero is shared, so both options use the same components and tokens.
+
+### Option B interactions (js/option-b.js)
+- Headline words rise in; panel, doctor and bubble enter in sequence.
+- The thought bubble types the questions in `#think-questions` (JSON), then walks A–D and settles on one option, then moves on.
+- Hovering or focusing an exam chip makes the bubble ask about that exam (`data-think` on each chip).
+- Idle float, sparkle twinkle and mouse parallax on wide screens; scroll reveals further down the page.
+- All motion is off for `prefers-reduced-motion`; without JS the hero is fully static and readable.
+
 ## Files
 
 ```
