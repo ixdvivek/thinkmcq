@@ -108,6 +108,7 @@
     gsap.fromTo(to, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.9, ease: "power2.inOut" });
     if (desktop.matches) gsap.to(wrap, { "--bubble-x": to.dataset.bubbleX, duration: 0.9, ease: "power2.inOut" });
     crossfadeText(to.dataset.question);
+    hero.dataset.active = String(i);   // CSS moves the bubble to this person's head on small screens
     current = i;
   };
   let cycle = null;

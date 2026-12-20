@@ -27,7 +27,7 @@
 /* ---------- Header: logo · centred plain nav · cart + login ---------- */
 @media (min-width: 1200px) { .theme-b { --header-h: 128px; } }
 .site-header--b .site-header__inner { padding-block: var(--space-6); }
-@media (min-width: 1200px) { .site-header--b .site-header__inner { padding-inline: clamp(var(--gutter), 9.75vw, 160px); } }
+.site-header--b .site-header__inner { padding-inline: max(var(--gutter), (100vw - var(--container-max)) / 2); }
 .site-header--b .brand__light { display: none !important; }
 .site-header--b .brand__dark { display: block !important; }
 .site-header--b .nav-main {
@@ -60,19 +60,28 @@
    Hero B
    ========================================================================== */
 .hero-b {
+  /* --split: where the sand panel starts, as a fraction of the viewport width */
+  --split: 0.5;
+  --copy-left: max(var(--gutter), (100vw - var(--container-max)) / 2);
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  display: flex;
+  min-height: max(100svh, 560px);       /* the whole first screen; the search band starts the second */
   padding-top: var(--header-h);
 }
-.hero-b__panel { display: none; }
-.hero-b__grid { display: grid; gap: var(--space-8); }
-.hero-b__copy { display: grid; gap: var(--space-5); justify-items: start; padding-block: var(--space-6) var(--space-10); }
+.hero-b__panel { position: absolute; inset: 0 0 0 calc(var(--split) * 100%); z-index: -1; background: var(--sand-100); }
+.hero-b__grid { flex: 1; display: flex; align-items: center; }
+.hero-b__copy {
+  display: grid; gap: var(--space-5); justify-items: start;
+  width: calc(100vw * var(--split) - var(--copy-left) - clamp(1rem, 3vw, 2.5rem));
+  padding-block: var(--space-10) var(--space-14);
+}
 .hero-b__title {
   max-width: 8.6em;
   font-family: var(--font-body);
   font-weight: var(--fw-semibold);
-  font-size: clamp(2.5rem, 1.6rem + 3.2vw, 4rem);
+  font-size: clamp(1.5rem, 0.55rem + 3.6vw, 4rem);
   line-height: 1;
   letter-spacing: -0.025em;
   color: #000;
@@ -80,27 +89,26 @@
 }
 .hero-b__title .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
 .hero-b__title .wi { display: inline-block; will-change: transform; }
-.hero-b__sub { max-width: 34em; font-size: var(--fs-sm); line-height: 1.45; color: #000; }
+.hero-b__sub { max-width: 34em; font-size: clamp(0.75rem, 0.68rem + 0.35vw, 0.9375rem); line-height: 1.45; color: #000; }
 
 /* Exam chips */
 .exam-chips {
-  display: grid; gap: var(--space-3);
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: grid; gap: clamp(6px, 0.75vw, 12px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   width: 100%; max-width: 574px;
-  margin-top: var(--space-5);
+  margin-top: clamp(0.25rem, 1.5vw, 1.25rem);
 }
-@media (min-width: 480px) { .exam-chips { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .exam-chip {
   position: relative;
   display: grid; align-content: start; gap: 0;
   height: 100%;
-  padding: var(--space-5);
+  padding: clamp(10px, 1.25vw, 20px);
   border-radius: var(--radius-md);
   background: var(--sand-100);
   transition: background-color var(--dur-fast), transform var(--dur-base) var(--ease-out);
 }
-.exam-chip span { font-size: 0.75rem; font-weight: var(--fw-semibold); line-height: 1.35; color: #5f5f73; margin-bottom: 2px; }
-.exam-chip strong { font-size: 1.375rem; font-weight: var(--fw-extrabold); line-height: 1.1; letter-spacing: -0.048px; color: #231f20; }
+.exam-chip span { font-size: clamp(0.625rem, 0.55rem + 0.25vw, 0.75rem); font-weight: var(--fw-semibold); line-height: 1.35; color: #5f5f73; margin-bottom: 2px; }
+.exam-chip strong { font-size: clamp(0.9375rem, 0.7rem + 0.75vw, 1.375rem); font-weight: var(--fw-extrabold); line-height: 1.1; letter-spacing: -0.048px; color: #231f20; white-space: nowrap; }
 .exam-chip::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit;
   box-shadow: inset 0 0 0 1.5px transparent;
@@ -109,24 +117,24 @@
 .exam-chip:hover, .exam-chip:focus-visible { background: var(--sand-200); transform: translateY(-2px); }
 .exam-chip.is-thinking::after { box-shadow: inset 0 0 0 1.5px var(--sky-500); }
 
-/* Stage: panel, doctor and thought bubble */
-.hero-b__stage {
-  position: relative;
-  min-height: 400px;
-  margin-inline: calc(-1 * var(--gutter));
-  background: var(--sand-100);
-  overflow: hidden;
-}
-/* People (slides). Only the active one is visible; GSAP cross-fades between them */
-.hero-b__person { position: absolute; bottom: 0; left: 50%; translate: -38% 0; width: min(62vw, 340px); opacity: 0; visibility: hidden; }
+/* Stage: people and bubble are positioned against the hero (the panel edge is --split) */
+.hero-b__stage { position: static; }
+
+/* People (slides). Only the active one is visible; GSAP cross-fades between them.
+   Width is the smaller of the Figma width (vw) and what fits under a fixed headroom (svh),
+   so there is always space above the head for the bubble. */
+.hero-b__person { position: absolute; bottom: 0; opacity: 0; visibility: hidden; }
 .hero-b__person.is-active { opacity: 1; visibility: visible; }
 .hero-b__person img { width: 100%; height: auto; }
-.hero-b__person--guy { width: min(60vw, 324px); }
+/* Figma img 1: 607 wide, 179px into the panel; img 2: 577 wide, 121px in, 70px lower */
+.hero-b__person--doctor { --headroom: clamp(150px, 20svh, 230px); left: calc(var(--split) * 100% + 10.9vw); width: min(37vw, 640px, (100svh - var(--header-h) - var(--headroom)) * 0.79); }
+.hero-b__person--guy    { --headroom: clamp(150px, 20svh, 230px); left: calc(var(--split) * 100% + 7.4vw);  width: min(35.2vw, 610px, (100svh - var(--header-h) - var(--headroom)) * 0.794); }
 
-/* Thought bubble — fixed 341×162 artboard from Figma; the wrapper scales it on small screens */
+/* Thought bubble — fixed 341×162 artboard from Figma; the wrapper scales it */
 .thought-wrap {
   position: absolute; z-index: 2;
-  top: var(--space-5); left: var(--gutter);
+  top: calc(var(--header-h) + clamp(20px, 4svh, 64px));
+  left: calc(var(--split) * 100% + var(--bubble-x, -6.34vw));
   width: 341px; height: 162px;
   transform-origin: 0 0;
   scale: var(--bubble-scale, 1);
@@ -144,77 +152,55 @@
   text-wrap: pretty;
 }
 
-/* Desktop: true split layout like the Figma frame (1640 artboard → vw values) */
-@media (min-width: 1024px) {
-  .hero-b { min-height: clamp(680px, calc(100svh - 98px), 926px); display: flex; }
-  .hero-b__panel { display: block; position: absolute; inset: 0 0 0 50%; z-index: -1; background: var(--sand-100); }
-  .hero-b__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; flex: 1; }
-  .hero-b__copy { align-content: center; padding-block: var(--space-10) var(--space-14); padding-right: var(--space-10); }
-  .hero-b__stage { position: static; min-height: 0; margin: 0; background: none; overflow: visible; }
-  /* Figma: 607 wide, left edge 179px into the panel, sitting on the search band */
-  .hero-b__person { translate: none; }
-  .hero-b__person--doctor { left: calc(50% + 10.9vw); width: clamp(420px, 37vw, 640px); }
-  /* Figma img 2: 577 wide, 121px into the panel */
-  .hero-b__person--guy { left: calc(50% + 7.4vw); width: clamp(400px, 35.2vw, 610px); }
-  /* Figma: bubble at x 725 / y 185 on a 1640 frame → 95px left of the panel */
-  .thought-wrap { top: calc(var(--header-h) + clamp(24px, 3.6vw, 57px)); left: calc(50% + var(--bubble-x, -6.34vw)); }
-}
-@media (min-width: 1024px) and (max-height: 820px) { .hero-b__person--doctor { width: clamp(380px, 31vw, 560px); } .hero-b__person--guy { width: clamp(360px, 29.5vw, 530px); } }
-/* ---------- Phones & tablets (Figma "iPhone 18 Pro Max - 1"): one sand canvas, copy on top,
-   bubble + person underneath, search band closing the first screen ---------- */
+/* ---------- Scaling down: same left/right layout, smaller pieces ---------- */
+@media (max-width: 1279.98px) { .thought-wrap { --bubble-scale: 0.88; } }
 @media (max-width: 1023.98px) {
-  .theme-b { --band-h: 144px; }
-  .site-header--b.site-header--overlay { background: var(--white); }
-  .hero-b {
-    display: flex; flex-direction: column;
-    min-height: calc(100svh - var(--band-h));
-    background: var(--sand-100);
-    overflow: visible;   /* the search band overlaps the person, as in Figma */
+  .hero-b { --split: 0.54; }
+  .hero-b .btn-row { flex-direction: column; align-items: stretch; width: 100%; max-width: 320px; }
+  .exam-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* People sit on the bottom edge; the bubble is anchored just above the doctor's head */
+  .hero-b { --pw-doc: min(56vw, 480px, (100svh - var(--header-h) - 150px) * 0.79); --pw-guy: min(53vw, 455px, (100svh - var(--header-h) - 150px) * 0.794); }
+  .hero-b__person--doctor { left: calc(var(--split) * 100% + 2vw); width: var(--pw-doc); }
+  .hero-b__person--guy    { left: calc(var(--split) * 100%);      width: var(--pw-guy); }
+  .thought-wrap {
+    --bubble-scale: 0.7; transform-origin: 0 100%;
+    top: auto; left: calc(var(--split) * 100% - 4vw);
+    bottom: calc(var(--pw-doc) * 1.265 - 30px);
+    transition: bottom 0.9s cubic-bezier(0.65, 0, 0.35, 1);
   }
-  .hero-b__grid { flex: 1; display: flex; flex-direction: column; gap: 0; }
-  .hero-b__copy { padding-block: var(--space-8) var(--space-6); gap: var(--space-4); }
-  .hero-b__title { font-size: clamp(2.25rem, 1.5rem + 3.4vw, 3.25rem); max-width: 8.3em; }
-  .hero-b__sub { font-size: var(--fs-xs); }
-  .hero-b .btn-row { flex-wrap: nowrap; width: 100%; max-width: 420px; }
-  .hero-b .btn-row .btn { min-width: 0; }
-  .hero-b .btn--ai { flex: 1; }
-  .exam-chips { display: none; }
+  /* second person is shorter: the bubble follows his head */
+  .hero-b[data-active="1"] .thought-wrap { bottom: calc(var(--pw-guy) * 1.26 - 30px); }
+}
+@media (max-width: 767.98px) {
+  .hero-b { --split: 0.56; }
+  .hero-b__copy { gap: var(--space-3); padding-block: var(--space-6) var(--space-8); }
+  .hero-b .btn-row { gap: var(--space-2); }
+  .hero-b .btn--outline { min-height: 36px; padding-inline: var(--space-3); font-size: var(--fs-2xs); }
+  .btn--ai img { width: 16px; height: 16px; }
+  .exam-chip { padding: 8px 9px; border-radius: 10px; }
+  .exam-chip span { font-size: 9.5px; }
+  .exam-chip strong { font-size: 13px; }
+  /* People sit on the bottom edge; the bubble floats just above the head, wherever that lands */
+  .hero-b { --pw-doc: 66vw; --pw-guy: 60vw; }
+  .hero-b__person--doctor { left: auto; right: -18vw; }
+  .hero-b__person--guy    { left: auto; right: -12vw; }
+  .thought-wrap { --bubble-scale: 0.5; left: calc(var(--split) * 100% - 6vw); }
+}
 
-  /* Stage takes whatever height is left; the person is sized from that height, not the width */
-  .hero-b__stage {
-    flex: 1;
-    min-height: clamp(250px, 36svh, 520px);
-    margin: 0; background: none; overflow: visible;
-  }
-  .thought-wrap { top: 0; left: 25%; --bubble-scale: 0.72; }
-  .hero-b__person {
-    left: 25%; translate: none;
-    top: calc(162px * 0.72 + 8px); bottom: -72px;
-    width: auto; height: auto;
-  }
-  .hero-b__person img { height: 100%; width: auto; max-width: none; }
-  .hero-b__person--guy { width: auto; }
-}
-@media (max-width: 1023.98px) and (max-height: 740px) { .hero-b__stage { min-height: 300px; } }
-@media (min-width: 640px) and (max-width: 1023.98px) {
-  .thought-wrap { --bubble-scale: 0.85; left: 30%; }
-  .hero-b__person { left: 30%; }
-  .hero-b__person { top: calc(162px * 0.85 + 8px); }
-}
 /* Short-label swap for the AI button on small screens */
 .lbl-short { display: none; }
-@media (max-width: 1023.98px) { .lbl-long { display: none; } .lbl-short { display: inline; } }
+@media (max-width: 767.98px) { .lbl-long { display: none; } .lbl-short { display: inline; } }
 
 /* Header login next to the menu button (phones & tablets) */
 .header-login { display: inline-flex; }
 @media (min-width: 1200px) { .header-login { display: none; } }
 
 /* iOS zooms into inputs under 16px — keep the compact sticky bar at 16px on touch screens */
-@media (max-width: 1023.98px) {
+@media (max-width: 767.98px) {
   .hero-search--band { padding-block: var(--space-4); top: calc(var(--space-3) - var(--space-4)); }
   .hero-search--band .searchbar { gap: var(--space-3); }
-  .hero-search.is-stuck .field-pill input { font-size: 16px; }
 }
+@media (max-width: 1023.98px) { .hero-search.is-stuck .field-pill input { font-size: 16px; } }
 
 /* Hide hero pieces before GSAP takes over (class set inline in <head>; removed by option-b.js, with a fallback) */
 .b-anim .hero-b__title .wi { transform: translateY(110%); }
