@@ -64,6 +64,8 @@
     [textA, textB] = [textB, textA];
   };
   gsap.set(textB, { autoAlpha: 0 });
+  // Seed the bubble offset inline: tweening an undefined custom property starts from 0 and makes the bubble jump
+  gsap.set(wrap, { "--bubble-x": slides[0].dataset.bubbleX });
 
   /* ---------- Entrance timeline ---------- */
   const words = $$(".wi", title);

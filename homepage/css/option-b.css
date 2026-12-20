@@ -134,7 +134,8 @@
 .thought-wrap {
   position: absolute; z-index: 2;
   top: calc(var(--header-h) + clamp(20px, 4svh, 64px));
-  left: calc(var(--split) * 100% + var(--bubble-x, -6.34vw));
+  --bubble-x: -6.34vw;   /* defined (not just a var() fallback) so GSAP tweens from the real start value */
+  left: calc(var(--split) * 100% + var(--bubble-x));
   width: 341px; height: 162px;
   transform-origin: 0 0;
   scale: var(--bubble-scale, 1);
