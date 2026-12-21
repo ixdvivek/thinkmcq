@@ -188,6 +188,43 @@
   .thought-wrap { --bubble-scale: 0.5; left: calc(var(--split) * 100% - 6vw); }
 }
 
+/* ---------- Phones (< 600px): stacked layout, Figma "iPhone 18 Pro Max - 1" (10046:1741) ----------
+   Copy on top, bubble + person below it, sand panel full width under the header, no exam chips.
+   Sizes are taken from the 440px frame and scale with the viewport. */
+@media (max-width: 599.98px) {
+  .hero-b {
+    --pw-doc: 69vw;            /* 303 / 440 */
+    --pw-guy: 64vw;
+    --sink: 19vw;              /* how far the people run under the search band (85 / 440) */
+    --bubble-scale: 0.63;      /* 215 / 341 */
+    display: block; min-height: 0;
+    padding-bottom: calc(var(--pw-doc) * 1.265 - var(--sink) + 162px * var(--bubble-scale) + 44px);
+  }
+  .hero-b__panel { inset: var(--header-h) 0 0 0; }
+  .hero-b__grid { display: block; }
+  .hero-b__copy { width: auto; gap: var(--space-3); padding-block: var(--space-8) 0; }
+  .hero-b__title { max-width: 8.6em; font-size: clamp(1.875rem, 9.1vw, 2.75rem); line-height: 1.06; letter-spacing: -0.02em; }
+  .hero-b__sub { max-width: none; font-size: 12px; line-height: 1.4; }
+  .hero-b .btn-row { display: grid; grid-template-columns: 147fr 191fr; gap: 9px; width: 100%; max-width: none; margin-top: var(--space-2); }
+  .hero-b .btn--outline { min-height: 40px; padding-inline: var(--space-2); font-size: 15px; justify-content: center; }
+  .btn--ai img { width: 18px; height: 18px; }
+  .exam-chips { display: none; }
+
+  /* People: bottom-centred, running a little under the search band */
+  .hero-b__person { bottom: calc(-1 * var(--sink)); }
+  .hero-b__person--doctor { left: 25.5vw; right: auto; width: var(--pw-doc); }
+  .hero-b__person--guy    { left: 22vw;   right: auto; width: var(--pw-guy); }
+
+  /* Bubble: centred, its tail resting on the active person's head */
+  .thought-wrap {
+    transform-origin: 0 100%;
+    left: calc(50% - 341px * var(--bubble-scale) / 2);
+    bottom: calc(var(--pw-doc) * 1.265 - var(--sink) - 6px);
+  }
+  .hero-b[data-active="1"] .thought-wrap { bottom: calc(var(--pw-guy) * 1.26 - var(--sink) - 6px); }
+}
+@media (max-width: 379.98px) { .hero-b { --bubble-scale: 0.58; } }
+
 /* Short-label swap for the AI button on small screens */
 .lbl-short { display: none; }
 @media (max-width: 767.98px) { .lbl-long { display: none; } .lbl-short { display: inline; } }
