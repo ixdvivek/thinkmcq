@@ -359,12 +359,16 @@
 @media (min-width: 1280px) { .pkg-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 
 .pkg-card { position: relative; display: flex; flex-direction: column; gap: var(--space-4); }
+/* Thumbnail: white tile, 1px light-grey hairline, transparent PNG/WebP illustration on top */
 .pkg-card__media {
   aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--color-bg-thumb);
+  border: 1px solid var(--color-border-thumb);
   border-radius: var(--radius-lg);
   transition: transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base);
 }
-.pkg-card__media img { width: 100%; height: 100%; object-fit: cover; }
+.pkg-card__media img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .pkg-card:hover .pkg-card__media { transform: translateY(-3px); box-shadow: var(--shadow-md); }
 .pkg-card__body { display: grid; gap: 2px; }
 .pkg-card__title {

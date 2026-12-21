@@ -54,6 +54,8 @@
 
   --color-border:           var(--grey-250);
   --color-border-subtle:    var(--grey-200);
+  --color-bg-thumb:         #ffffff;   /* package thumbnail tile */
+  --color-border-thumb:     #eeeff0;   /* package thumbnail hairline (Figma) */
   --color-border-input:     var(--grey-350);
 
   --color-accent:           var(--cyan-400);
