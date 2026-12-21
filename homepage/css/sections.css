@@ -57,15 +57,51 @@
 /* ---------- Welcome (Smarter preparation) ---------- */
 .welcome .t-lead span { display: block; }
 
-/* ---------- Council logos ---------- */
-.councils { padding-block: var(--space-10) var(--section-y); text-align: center; }
-.councils__img { width: min(1112px, 100%); margin-inline: auto; }
-@media (max-width: 639.98px) {
-  .councils__scroll { overflow-x: auto; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scrollbar-width: none; }
-  .councils__scroll::-webkit-scrollbar { display: none; }
-  .councils__img { width: 680px; max-width: none; }
+/* ---------- Council logos (shared by both options) ---------- */
+.councils { padding-block: var(--space-14) var(--section-y); text-align: center; }
+/* Rows are fixed so no logo is ever left alone on a line:
+   desktop 5 + 6, tablet 4 + 4 + 3, phone 3 + 3 + 3 + 2.
+   Two zero-height flex items (the list's ::before / ::after) act as line breaks,
+   and `order` places them between the right logos. */
+.logo-wall {
+  --logo-w: clamp(64px, 11.5vw, 180px);
+  --logo-gap: clamp(12px, 2.6vw, 48px);
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: var(--space-6) var(--logo-gap);
+  max-width: 1320px; margin-inline: auto;
 }
-.councils__note { margin-top: var(--space-4); font-size: var(--fs-overline); color: var(--ink-600); }
+.logo-wall::before, .logo-wall::after { content: ""; flex-basis: 100%; height: 0; }
+.logo-wall picture { display: contents; }
+.logo-wall li { display: grid; place-items: center; width: var(--logo-w); height: calc(var(--logo-w) * 0.78); }
+.logo-wall img { max-width: 100%; max-height: calc(var(--logo-w) * 0.62); width: auto; height: auto; object-fit: contain; transition: transform var(--dur-base) var(--ease-out); }
+
+/* Desktop: 5 + 6 */
+.logo-wall li:nth-child(-n+5) { order: 1; }
+.logo-wall::before { order: 2; }
+.logo-wall li:nth-child(n+6) { order: 3; }
+.logo-wall::after { order: 4; }
+
+/* Tablet & phone: 4 + 4 + 3 */
+@media (max-width: 1023.98px) {
+  .logo-wall { --logo-w: clamp(64px, 17vw, 150px); --logo-gap: clamp(12px, 4vw, 40px); }
+  .logo-wall li:nth-child(-n+4) { order: 1; }
+  .logo-wall::before { order: 2; }
+  .logo-wall li:nth-child(n+5) { order: 3; }
+  .logo-wall::after { order: 4; }
+  .logo-wall li:nth-child(n+9) { order: 5; }
+}
+
+/* Phone: 3 + 3 + 3 + 2 on a 6-column grid (last two centred), so logos stay legible */
+@media (max-width: 599.98px) {
+  .logo-wall { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-5) var(--space-3); --logo-w: 100%; }
+  .logo-wall::before, .logo-wall::after { display: none; }
+  .logo-wall li { grid-column: span 2; order: 0 !important; width: 100%; height: 76px; }
+  .logo-wall img { max-height: 58px; }
+  .logo-wall li:nth-child(10) { grid-column: 2 / 4; }
+  .logo-wall li:nth-child(11) { grid-column: 4 / 6; }
+}
+.logo-wall li:hover img { transform: scale(1.05); }
+.councils__note { margin-top: var(--space-6); font-size: var(--fs-overline); color: var(--ink-600); }
 
 /* ---------- Packages ---------- */
 .packages .section-head { margin-bottom: var(--space-8); }
