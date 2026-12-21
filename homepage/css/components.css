@@ -457,11 +457,9 @@
   padding: clamp(0.75rem, 3.4%, 1.75rem) clamp(0.75rem, 3.6%, 1.75rem);
   background: var(--white); border-radius: 6px;
   box-shadow: 0 6px 24px rgb(0 0 0 / 0.08);
-  transition: transform var(--dur-base) var(--ease-out);
 }
 .split__badge img { display: block; width: 100%; height: auto; }
-.split__badge:hover { transform: translateY(-2px); }
-.split__badge:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+
 .split__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 899.98px) { .split__media { aspect-ratio: 16 / 10; } }
 .split__copy { display: grid; gap: var(--stack-gap); justify-items: start; }
