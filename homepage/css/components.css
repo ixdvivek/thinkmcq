@@ -447,8 +447,21 @@
   .split { grid-template-columns: minmax(0, 560fr) minmax(0, 624fr); gap: clamp(2.5rem, 5vw, 4.375rem); }
   .split--reverse .split__media { order: 2; }
 }
-.split__media { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 1; }
+.split__media { position: relative; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 1; }
 .split__media picture { display: block; height: 100%; }
+/* "From the house of Souvenir International" badge over the About image */
+.split__badge {
+  position: absolute; left: 8.2%; bottom: 8.2%;
+  width: clamp(150px, 42%, 368px);
+  display: grid; place-items: center;
+  padding: clamp(0.75rem, 3.4%, 1.75rem) clamp(0.75rem, 3.6%, 1.75rem);
+  background: var(--white); border-radius: 6px;
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.08);
+  transition: transform var(--dur-base) var(--ease-out);
+}
+.split__badge img { display: block; width: 100%; height: auto; }
+.split__badge:hover { transform: translateY(-2px); }
+.split__badge:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 .split__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 899.98px) { .split__media { aspect-ratio: 16 / 10; } }
 .split__copy { display: grid; gap: var(--stack-gap); justify-items: start; }
